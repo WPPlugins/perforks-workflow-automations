@@ -1,0 +1,5583 @@
+# Copyright (C) 2026 Perforks
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Perforks Workflow Automations 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/perforks-workflow-automations\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T16:35:47+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: perforks-workflow-automations\n"
+
+#. Plugin Name of the plugin
+#: perforks-workflow-automations.php
+#: includes/class-autoany-admin.php:51
+msgid "Perforks Workflow Automations"
+msgstr ""
+
+#. Description of the plugin
+#: perforks-workflow-automations.php
+msgid "Build \"when → if → do\" workflows with schedules for updates, backups, scans, content, forms and actions of any installed plugin."
+msgstr ""
+
+#. Author of the plugin
+#: perforks-workflow-automations.php
+msgid "Perforks"
+msgstr ""
+
+#. Author URI of the plugin
+#: perforks-workflow-automations.php
+msgid "https://perforks.com"
+msgstr ""
+
+#: includes/class-autoany-admin.php:43
+msgid "Automations on this site may use data from the event that started them, for example the fields of a submitted form, a comment or an order. That data is kept in the run log of Perforks Workflow Automations for the number of days set in its settings (30 by default) and is then deleted. Depending on how an automation is set up, the data may be sent by e-mail, or to another service chosen by the site administrator (a webhook address or Telegram)."
+msgstr ""
+
+#: includes/class-autoany-admin.php:51
+msgid "Workflow Automation"
+msgstr ""
+
+#: includes/class-autoany-admin.php:52
+#: includes/class-autoany-admin.php:95
+#: includes/class-autoany-admin.php:201
+#: includes/class-autoany-recipes.php:29
+msgid "Recipes"
+msgstr ""
+
+#: includes/class-autoany-admin.php:53
+#: includes/class-autoany-admin.php:202
+#: includes/class-autoany-admin.php:426
+msgid "Add recipe"
+msgstr ""
+
+#: includes/class-autoany-admin.php:54
+#: includes/class-autoany-admin.php:819
+msgid "Logs"
+msgstr ""
+
+#: includes/class-autoany-admin.php:55
+#: includes/class-autoany-admin.php:1016
+msgid "Discover"
+msgstr ""
+
+#: includes/class-autoany-admin.php:56
+#: includes/class-autoany-admin.php:1275
+msgid "Settings"
+msgstr ""
+
+#: includes/class-autoany-admin.php:130
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-autoany-admin.php:163
+msgid "Success"
+msgstr ""
+
+#: includes/class-autoany-admin.php:164
+#: includes/class-autoany-admin.php:858
+#: includes/class-autoany-admin.php:896
+#: includes/integrations/learning.php:91
+msgid "Failed"
+msgstr ""
+
+#: includes/class-autoany-admin.php:165
+#: includes/class-autoany-admin.php:863
+msgid "Queued"
+msgstr ""
+
+#: includes/class-autoany-admin.php:166
+#: includes/class-autoany-admin.php:862
+msgid "Running"
+msgstr ""
+
+#: includes/class-autoany-admin.php:167
+#: includes/class-autoany-admin.php:861
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-autoany-admin.php:168
+#: includes/class-autoany-admin.php:859
+#: includes/class-autoany-admin.php:896
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-autoany-admin.php:169
+#: includes/class-autoany-admin.php:860
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-autoany-admin.php:170
+#: includes/class-autoany-admin.php:438
+msgid "Active"
+msgstr ""
+
+#: includes/class-autoany-admin.php:171
+msgid "Paused"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: includes/class-autoany-admin.php:434
+msgid "Name"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: assets/builder.js:315
+#: assets/builder.js:317
+#: assets/builder.js:320
+#: assets/builder.js:1186
+msgid "When"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+msgid "Steps"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: includes/class-autoany-admin.php:1052
+msgid "Next run"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: includes/class-autoany-admin.php:896
+msgid "Last run"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: includes/integrations/community.php:487
+#: includes/integrations/content.php:408
+#: includes/integrations/events.php:142
+msgid "Status"
+msgstr ""
+
+#: includes/class-autoany-admin.php:207
+#: includes/class-autoany-admin.php:781
+#: includes/class-autoany-admin.php:1137
+msgid "Actions"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: includes/class-autoany-admin.php:226
+#, php-format
+msgid "Needs %s"
+msgstr ""
+
+#: includes/class-autoany-admin.php:229
+#: includes/class-autoany-admin.php:1418
+#: includes/class-autoany-admin.php:1426
+msgid "This recipe was not saved on this screen, or the site's security keys changed. Open it, review it and save it to use it again."
+msgstr ""
+
+#: includes/class-autoany-admin.php:229
+msgid "Needs review"
+msgstr ""
+
+#: includes/class-autoany-admin.php:233
+msgid "Run now"
+msgstr ""
+
+#: includes/class-autoany-admin.php:234
+msgid "Pause"
+msgstr ""
+
+#: includes/class-autoany-admin.php:236
+#: includes/integrations/core.php:757
+msgid "Activate"
+msgstr ""
+
+#: includes/class-autoany-admin.php:238
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-autoany-admin.php:239
+msgid "Delete"
+msgstr ""
+
+#: includes/class-autoany-admin.php:239
+msgid "Delete this recipe? Its history is kept until the log cleanup."
+msgstr ""
+
+#: includes/class-autoany-admin.php:244
+msgid "No recipes yet. Start from a template below or add your own."
+msgstr ""
+
+#: includes/class-autoany-admin.php:261
+msgid "Suggested for this site"
+msgstr ""
+
+#: includes/class-autoany-admin.php:261
+msgid "Ready-made recipes for the plugins active on this site. The list follows the plugins you add or remove. Templates are added paused, so you can review them before they run."
+msgstr ""
+
+#: includes/class-autoany-admin.php:264
+msgid "More templates"
+msgstr ""
+
+#: includes/class-autoany-admin.php:264
+msgid "Start from a template"
+msgstr ""
+
+#: includes/class-autoany-admin.php:266
+msgid "Templates are added paused, so you can review them before they run."
+msgstr ""
+
+#. translators: %d: number of templates.
+#: includes/class-autoany-admin.php:271
+#, php-format
+msgid "%d template for plugins that are not active"
+msgid_plural "%d templates for plugins that are not active"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:292
+msgid "New"
+msgstr ""
+
+#: includes/class-autoany-admin.php:299
+msgid "Add again"
+msgstr ""
+
+#: includes/class-autoany-admin.php:299
+msgid "Add"
+msgstr ""
+
+#: includes/class-autoany-admin.php:301
+msgid "Already added"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: includes/class-autoany-admin.php:306
+#, php-format
+msgid "Needs %s."
+msgstr ""
+
+#: includes/class-autoany-admin.php:331
+#: includes/class-autoany-admin.php:356
+#: includes/class-autoany-admin.php:363
+msgid "Perforks Workflow Automations:"
+msgstr ""
+
+#. translators: %s: table names.
+#: includes/class-autoany-admin.php:335
+#, php-format
+msgid "The plugin could not create its database tables (%s), so no recipe runs and nothing is logged. Check that the database user may create tables; the plugin tries again on every page load."
+msgstr ""
+
+#. translators: %s: database error.
+#: includes/class-autoany-admin.php:341
+#, php-format
+msgid "Database error: %s"
+msgstr ""
+
+#: includes/class-autoany-admin.php:356
+msgid "This active recipe uses a plugin that is not active, so it will fail until the plugin is back or the recipe is changed:"
+msgid_plural "These active recipes use a plugin that is not active, so they will fail until the plugin is back or the recipes are changed:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of suggested recipes.
+#: includes/class-autoany-admin.php:365
+#, php-format
+msgid "%d new ready-made recipe fits the plugins on this site."
+msgid_plural "%d new ready-made recipes fit the plugins on this site."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:366
+msgid "See them"
+msgstr ""
+
+#: includes/class-autoany-admin.php:367
+msgid "Not now"
+msgstr ""
+
+#: includes/class-autoany-admin.php:426
+msgid "Edit recipe"
+msgstr ""
+
+#: includes/class-autoany-admin.php:429
+msgid "This recipe was not saved on this screen, or the site's security keys changed, so it does not run. Review it and save it to use it again."
+msgstr ""
+
+#: includes/class-autoany-admin.php:434
+msgid "e.g. Weekly updates with backup"
+msgstr ""
+
+#: includes/class-autoany-admin.php:436
+msgid "Loading the builder…"
+msgstr ""
+
+#: includes/class-autoany-admin.php:437
+msgid "Recipe (JSON)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:439
+msgid "I understand that this recipe may update plugins, change settings or run other plugins' actions on its own."
+msgstr ""
+
+#: includes/class-autoany-admin.php:440
+msgid "Save recipe"
+msgstr ""
+
+#: includes/class-autoany-admin.php:442
+msgid "JSON reference (advanced)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:492
+msgid "inactive plugin"
+msgstr ""
+
+#: includes/class-autoany-admin.php:624
+msgid "Default template"
+msgstr ""
+
+#: includes/class-autoany-admin.php:767
+msgid "Format"
+msgstr ""
+
+#: includes/class-autoany-admin.php:775
+msgid "Tokens: {{site.name}}, {{site.url}}, {{site.admin_email}}, {{date.now}}, {{trigger.…}}, {{steps.0.message}}. notify.on: inherit | failure | always | never. Condition ops: eq, neq, contains, not_contains, gt, lt, empty, not_empty."
+msgstr ""
+
+#: includes/class-autoany-admin.php:781
+msgid "Triggers"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-autoany-admin.php:793
+#, php-format
+msgid "needs %s"
+msgstr ""
+
+#. translators: %s: comma-separated list of argument names.
+#: includes/class-autoany-admin.php:801
+#, php-format
+msgid "Arguments: %s"
+msgstr ""
+
+#. translators: %s: comma-separated list of tokens.
+#: includes/class-autoany-admin.php:805
+#, php-format
+msgid "Tokens: %s"
+msgstr ""
+
+#: includes/class-autoany-admin.php:826
+#: includes/class-autoany-admin.php:1455
+msgid "Run not found."
+msgstr ""
+
+#: includes/class-autoany-admin.php:830
+#: includes/class-autoany-admin.php:934
+msgid "All runs"
+msgstr ""
+
+#: includes/class-autoany-admin.php:830
+msgid "All runs of this recipe"
+msgstr ""
+
+#: includes/class-autoany-admin.php:835
+msgid "Run this recipe again now, with the same trigger data? Its steps will really run."
+msgstr ""
+
+#: includes/class-autoany-admin.php:838
+msgid "Run again with the same data"
+msgstr ""
+
+#: includes/class-autoany-admin.php:838
+msgid "Uses the recipe as it is now; data such as an order is read again."
+msgstr ""
+
+#: includes/class-autoany-admin.php:840
+msgid "Activate the recipe to run it again."
+msgstr ""
+
+#: includes/class-autoany-admin.php:844
+msgid "Why it failed"
+msgstr ""
+
+#: includes/class-autoany-admin.php:844
+msgid "Reason"
+msgstr ""
+
+#: includes/class-autoany-admin.php:846
+msgid "Action"
+msgstr ""
+
+#: includes/class-autoany-admin.php:846
+#: includes/class-autoany-admin.php:940
+#: includes/class-autoany-admin.php:955
+#: includes/integrations/learning.php:86
+msgid "Result"
+msgstr ""
+
+#: includes/class-autoany-admin.php:846
+msgid "Message"
+msgstr ""
+
+#: includes/class-autoany-admin.php:846
+msgctxt "milliseconds column header"
+msgid "ms"
+msgstr ""
+
+#: includes/class-autoany-admin.php:851
+msgid "Data"
+msgstr ""
+
+#: includes/class-autoany-admin.php:856
+msgid "All results"
+msgstr ""
+
+#: includes/class-autoany-admin.php:857
+#: includes/class-autoany-admin.php:896
+msgid "Succeeded"
+msgstr ""
+
+#. translators: %d: recipe id.
+#: includes/class-autoany-admin.php:883
+#, php-format
+msgid "Deleted recipe #%d"
+msgstr ""
+
+#: includes/class-autoany-admin.php:890
+msgid "Nothing has run yet."
+msgstr ""
+
+#: includes/class-autoany-admin.php:893
+msgid "Per recipe"
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/class-autoany-admin.php:895
+#, php-format
+msgid "Runs of the last %d day (change it in Settings)."
+msgid_plural "Runs of the last %d days (change it in Settings)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:896
+#: includes/class-autoany-admin.php:936
+#: includes/class-autoany-admin.php:955
+msgid "Recipe"
+msgstr ""
+
+#: includes/class-autoany-admin.php:896
+msgid "Runs"
+msgstr ""
+
+#: includes/class-autoany-admin.php:896
+msgid "Last failure and why"
+msgstr ""
+
+#: includes/class-autoany-admin.php:929
+msgid "Recipes that were deleted"
+msgstr ""
+
+#: includes/class-autoany-admin.php:936
+msgid "All recipes"
+msgstr ""
+
+#: includes/class-autoany-admin.php:944
+msgid "Filter"
+msgstr ""
+
+#: includes/class-autoany-admin.php:946
+msgid "Clear"
+msgstr ""
+
+#: includes/class-autoany-admin.php:952
+msgid "No runs match these filters."
+msgstr ""
+
+#: includes/class-autoany-admin.php:955
+msgid "Started"
+msgstr ""
+
+#: includes/class-autoany-admin.php:955
+#: assets/builder.js:1188
+msgid "Trigger"
+msgstr ""
+
+#: includes/class-autoany-admin.php:955
+msgid "What happened and why"
+msgstr ""
+
+#: includes/class-autoany-admin.php:965
+msgid "Newer"
+msgstr ""
+
+#. translators: 1: page number, 2: number of pages.
+#: includes/class-autoany-admin.php:968
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: includes/class-autoany-admin.php:970
+msgid "Older"
+msgstr ""
+
+#: includes/class-autoany-admin.php:994
+msgid "No reason was recorded."
+msgstr ""
+
+#: includes/class-autoany-admin.php:998
+msgid "Ran; the recipe has no steps."
+msgstr ""
+
+#. translators: 1: number of steps, 2: message of the last step.
+#: includes/class-autoany-admin.php:1001
+#, php-format
+msgid "%1$d step done. %2$s"
+msgid_plural "%1$d steps done. Last: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:1003
+msgid "Waiting in a \"Wait\" step; it continues by itself."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1005
+msgid "In the queue; it starts within a minute."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1007
+msgid "Running now."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1018
+msgid "Everything below comes from the plugins installed on this site. Use the names in recipes with the \"Any plugin\" triggers and actions."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1025
+msgid "1. Events of any plugin (record them)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1025
+msgid "Start recording, then do the thing you want to automate once (submit a form, complete an order, approve a booking…). Every action hook that plugins fire meanwhile appears here and can be used with the trigger \"When any hook of any plugin runs\"."
+msgstr ""
+
+#. translators: %d: minutes.
+#: includes/class-autoany-admin.php:1032
+#, php-format
+msgid "Recording… %d minute left."
+msgid_plural "Recording… %d minutes left."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:1033
+msgid "Stop"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1035
+msgid "Record for 10 minutes"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1035
+msgid "Clear list"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1051
+msgid "2. Scheduled tasks of every plugin"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1051
+msgid "Use them with the action \"Run a scheduled task of any plugin now\" to run them on your own schedule (e.g. a sitemap rebuild, a sync or a backup task)."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1052
+msgid "Task"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1052
+#: includes/integrations/core.php:747
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1052
+msgid "Its own schedule"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1054
+msgid "(inactive plugin)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1059
+msgid "3. Abilities (WordPress 6.9+)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1063
+#: includes/integrations/abilities.php:27
+msgid "Ability"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1063
+#: includes/integrations/events.php:114
+msgid "Description"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1069
+msgid "No plugin has registered abilities yet."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1072
+msgid "This WordPress version has no Abilities API."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1100
+msgid "Every hook in the code"
+msgstr ""
+
+#. translators: %s: number of hooks.
+#: includes/class-autoany-admin.php:1102
+#, php-format
+msgid "Perforks Workflow Automations reads the code of WordPress, of every installed plugin and of the active theme, and lists every hook they fire: %s so far. Pick one to start a recipe when it runs (\"action\" hooks can also be run as a step). The list updates by itself when a plugin is added or updated."
+msgstr ""
+
+#. translators: %d: number of sources.
+#: includes/class-autoany-admin.php:1105
+#, php-format
+msgid "Reading the code of %d source in the background…"
+msgid_plural "Reading the code of %d sources in the background…"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:1108
+msgid "What was read"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1108
+msgid "Source"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1108
+msgid "Version"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1108
+msgid "Hooks"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1108
+msgid "Read"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1110
+msgid "reading…"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1110
+msgid "waiting…"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1115
+msgid "Read all the code again"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1119
+msgid "Search hooks"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1119
+msgid "Search hooks: e.g. order paid, form submit, backup…"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1120
+msgid "Hook type"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1120
+msgid "Actions and filters"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1120
+msgid "Actions (something happened)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1120
+msgid "Filters (a value is being prepared)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1121
+msgid "Source of the hook"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1121
+msgid "Everything"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1125
+msgid "Search"
+msgstr ""
+
+#. translators: %s: number of hooks.
+#: includes/class-autoany-admin.php:1133
+#, php-format
+msgid "%s hook found."
+msgid_plural "%s hooks found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-autoany-admin.php:1137
+msgid "Hook"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1137
+msgid "From"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1137
+msgid "What it is"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1139
+#: assets/builder.js:734
+msgid "filter"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1139
+#: assets/builder.js:734
+msgid "action"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1141
+msgid "name varies"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1144
+msgid "deprecated"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1162
+msgid "When it runs…"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1164
+msgid "Run it as a step"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1167
+msgid "Replace the {…} part with a real value to use it."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1199
+msgid "Reading the code again in the background; refresh this page in a minute."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1208
+#: includes/class-autoany-admin.php:1482
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1281
+msgid "Notification emails"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1281
+msgid "One or more addresses (one per line or comma separated). They receive an email when an automation fails. Each recipe can add more recipients."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1282
+#: includes/integrations/core.php:429
+#: assets/builder.js:1315
+msgid "Send an email"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1284
+msgid "Only when something fails"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1285
+#: assets/builder.js:1320
+msgid "After every run"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1286
+msgid "Never"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1291
+msgid "Repeat errors (minutes)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1291
+msgid "How many minutes to wait before the same error of the same recipe is emailed again. 0 = email every time."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1292
+msgid "Keep the run log (days)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1294
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1298
+msgid "Send a test email"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1307
+msgid "WP-Cron is disabled on this site (DISABLE_WP_CRON). Make sure a real server cron calls wp-cron.php every few minutes, otherwise schedules will not run."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1324
+msgid "Some automations are more than 30 minutes late. WP-Cron only runs when the site has visitors; for exact timing add a real server cron job that calls wp-cron.php every 5 minutes."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1358
+msgid "Give the recipe a name."
+msgstr ""
+
+#. translators: %s: action labels.
+#: includes/class-autoany-admin.php:1366
+#, php-format
+msgid "This recipe contains steps that change the site (%s). Tick the confirmation box to activate it."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1372
+msgid "Recipe saved."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1386
+#: includes/class-autoany-recipes.php:373
+msgid "Recipe not found."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1392
+#: includes/class-autoany-admin.php:1463
+msgid "Activate the recipe first."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1403
+#: includes/class-autoany-admin.php:1470
+msgid "The run could not be queued. Check that background jobs work on this site (Tools > Scheduled Actions)."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1406
+msgid "Queued. It runs in the background within a minute; see the Logs."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1410
+msgid "Recipe paused."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1414
+msgid "This recipe changes the site on its own. Open it, review it and activate it from the editor."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1421
+msgid "Recipe activated."
+msgstr ""
+
+#. translators: %s: name or title of the original.
+#: includes/class-autoany-admin.php:1430
+#: includes/integrations/pages.php:262
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1435
+msgid "Recipe duplicated (paused)."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1439
+msgid "Recipe deleted."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1459
+msgid "This run has no trigger data to run again with."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1473
+msgid "Queued. It runs in the background within a minute; it appears at the top of the Logs."
+msgstr ""
+
+#. translators: 1: run id, 2: date.
+#: includes/class-autoany-admin.php:1519
+#, php-format
+msgid "Data from the last real run (#%1$d, %2$s)."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1544
+msgid "No real run yet, so sample values in [brackets] stand in for the trigger data."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1544
+msgid "This trigger provides no data."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1580
+msgid "Unknown action."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-autoany-admin.php:1584
+#, php-format
+msgid "%s is not active, so this step would fail."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-autoany-admin.php:1584
+#: includes/class-autoany-runner.php:312
+msgid "A required plugin"
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/class-autoany-admin.php:1594
+#, php-format
+msgid "\"%s\" is empty."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1600
+#: includes/integrations/form-builder.php:489
+#: assets/builder.js:518
+msgid "Yes"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1600
+#: includes/integrations/form-builder.php:490
+#: assets/builder.js:519
+msgid "No"
+msgstr ""
+
+#: includes/class-autoany-admin.php:1654
+msgid "Template added as a paused recipe. Review it and tick Active."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1672
+msgid "None of the email addresses is valid."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1674
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1689
+msgid "Test email sent."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1703
+msgid "Recording for 10 minutes. Now do the thing you want to automate, then come back here."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1706
+msgid "Recording stopped."
+msgstr ""
+
+#: includes/class-autoany-admin.php:1709
+msgid "List cleared."
+msgstr ""
+
+#: includes/class-autoany-log.php:386
+msgid "The background job of this run no longer exists."
+msgstr ""
+
+#: includes/class-autoany-log.php:395
+msgid "The process that ran this run ended before the run finished."
+msgstr ""
+
+#. translators: 1: site name, 2: recipe name.
+#: includes/class-autoany-notifier.php:56
+#, php-format
+msgid "[%1$s] Automation failed: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: recipe name.
+#: includes/class-autoany-notifier.php:58
+#, php-format
+msgid "[%1$s] Automation finished: %2$s"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-autoany-notifier.php:143
+#: includes/class-autoany-notifier.php:185
+#, php-format
+msgid "The background job stopped unexpectedly: %s"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-autoany-notifier.php:162
+#, php-format
+msgid "[%s] Automation job crashed"
+msgstr ""
+
+#. translators: %d: seconds.
+#: includes/class-autoany-notifier.php:183
+#: includes/class-autoany-plugin.php:460
+#, php-format
+msgid "it did not finish within %d seconds"
+msgstr ""
+
+#: includes/class-autoany-notifier.php:208
+msgid "Add at least one email address first."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-autoany-notifier.php:211
+#, php-format
+msgid "[%s] Perforks Workflow Automations test email"
+msgstr ""
+
+#: includes/class-autoany-notifier.php:212
+msgid "Notifications work. You will receive an email like this when an automation fails."
+msgstr ""
+
+#: includes/class-autoany-notifier.php:213
+msgid "WordPress could not send the email. Check the mail settings of the site."
+msgstr ""
+
+#: includes/class-autoany-notifier.php:228
+msgid "An automation failed"
+msgstr ""
+
+#: includes/class-autoany-notifier.php:228
+msgid "An automation finished"
+msgstr ""
+
+#: includes/class-autoany-notifier.php:243
+msgid "Open the run log"
+msgstr ""
+
+#: includes/class-autoany-notifier.php:244
+msgid "Sent by Perforks Workflow Automations. Change recipients in Workflow Automation → Settings."
+msgstr ""
+
+#. translators: %d: number of runs.
+#: includes/class-autoany-plugin.php:205
+#, php-format
+msgid "Not run: this event fired more than %d times in one page load or background job, so the extra ones were dropped."
+msgstr ""
+
+#: includes/class-autoany-plugin.php:211
+msgid "Not run: recipes kept starting each other, so the chain was stopped to avoid a loop."
+msgstr ""
+
+#. translators: %s: size.
+#: includes/class-autoany-plugin.php:218
+#, php-format
+msgid "Not run: the data of this event is larger than %s, too much to keep in the run log."
+msgstr ""
+
+#: includes/class-autoany-plugin.php:254
+msgid "This run could not be queued, so it did not start."
+msgstr ""
+
+#. translators: %d: number of runs.
+#: includes/class-autoany-plugin.php:303
+#, php-format
+msgid "Not run: more than %d events in one minute for this recipe, so the extra ones were dropped."
+msgstr ""
+
+#. translators: 1: earlier run id, 2: user name.
+#: includes/class-autoany-plugin.php:370
+#, php-format
+msgid "Run again (from run #%1$d) by %2$s"
+msgstr ""
+
+#. translators: %s: user name.
+#: includes/class-autoany-plugin.php:374
+#, php-format
+msgid "Run now by %s"
+msgstr ""
+
+#: includes/class-autoany-plugin.php:588
+msgid "The plugin was deactivated before this run finished."
+msgstr ""
+
+#: includes/class-autoany-recipes.php:159
+#: assets/builder.js:275
+msgid "The recipe must be a JSON object."
+msgstr ""
+
+#. translators: %s: trigger id.
+#: includes/class-autoany-recipes.php:168
+#: assets/builder.js:279
+#, php-format,js-format
+msgid "Unknown trigger \"%s\"."
+msgstr ""
+
+#: includes/class-autoany-recipes.php:179
+msgid "Choose the hook that starts this recipe."
+msgstr ""
+
+#. translators: %s: hook name.
+#: includes/class-autoany-recipes.php:181
+#, php-format
+msgid "The hook \"%s\" cannot start a recipe: it carries passwords or keys, or it runs on every page before WordPress is ready."
+msgstr ""
+
+#: includes/class-autoany-recipes.php:187
+msgid "A one-time schedule needs a start date and time."
+msgstr ""
+
+#: includes/class-autoany-recipes.php:199
+msgid "Choose at least one weekday (0 = Sunday … 6 = Saturday)."
+msgstr ""
+
+#. translators: %s: operator.
+#: includes/class-autoany-recipes.php:230
+#, php-format
+msgid "Unknown condition operator \"%s\"."
+msgstr ""
+
+#. translators: %d: maximum.
+#: includes/class-autoany-recipes.php:247
+#, php-format
+msgid "A recipe can have up to %d steps."
+msgstr ""
+
+#. translators: 1: step number, 2: action id.
+#: includes/class-autoany-recipes.php:254
+#: assets/builder.js:285
+#, php-format,js-format
+msgid "Step %1$d: unknown action \"%2$s\"."
+msgstr ""
+
+#. translators: 1: step number, 2: field label.
+#: includes/class-autoany-recipes.php:261
+#, php-format
+msgid "Step %1$d: \"%2$s\" must be a fixed value; it cannot take data from the trigger."
+msgstr ""
+
+#. translators: %d: step number.
+#: includes/class-autoany-recipes.php:266
+#, php-format
+msgid "Step %d: replace the {…} part of the route with a real value or a token."
+msgstr ""
+
+#. translators: 1: step number, 2: hook.
+#: includes/class-autoany-recipes.php:271
+#, php-format
+msgid "Step %1$d: the hook \"%2$s\" cannot be run from a recipe."
+msgstr ""
+
+#. translators: 1: step number, 2: meta key.
+#: includes/class-autoany-recipes.php:275
+#, php-format
+msgid "Step %1$d: the field \"%2$s\" cannot be set from a recipe. Use a plain name (letters, digits, _ - . :) that is not a protected WordPress field."
+msgstr ""
+
+#. translators: 1: step number, 2: option.
+#: includes/class-autoany-recipes.php:279
+#, php-format
+msgid "Step %1$d: the setting \"%2$s\" cannot be changed from a recipe."
+msgstr ""
+
+#. translators: %s: JSON error.
+#: includes/class-autoany-recipes.php:342
+#: assets/builder.js:1365
+#, php-format,js-format
+msgid "The JSON is not valid: %s"
+msgstr ""
+
+#: includes/class-autoany-recipes.php:406
+msgid "The recipe could not be stored: the database refused some of its text (for example an emoji on an older database table)."
+msgstr ""
+
+#. translators: %s: hook name.
+#: includes/class-autoany-recipes.php:589
+#, php-format
+msgid "When hook %s runs"
+msgstr ""
+
+#: includes/class-autoany-registry.php:57
+#: includes/class-autoany-registry.php:81
+msgid "Other"
+msgstr ""
+
+#: includes/class-autoany-rollback.php:38
+msgid "Rollback copies need an uploads folder on this server, but this site keeps its uploads on remote storage. Switch off \"Roll back an update that breaks the site\" for this step to update without a copy."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:41
+msgid "Could not create the folder for rollback copies in wp-content."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:51
+msgid "Could not protect the folder for rollback copies."
+msgstr ""
+
+#. translators: %s: plugin or theme.
+#: includes/class-autoany-rollback.php:79
+#, php-format
+msgid "Nothing to back up for %s."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:108
+msgid "WordPress could not access the file system to roll back."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:111
+msgid "The rollback copy is missing."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:151
+msgid "Could not create a temporary folder for the rollback."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:160
+msgid "The rollback copy is incomplete."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:167
+msgid "Could not remove the broken version."
+msgstr ""
+
+#. translators: %s: folder path.
+#: includes/class-autoany-rollback.php:173
+#, php-format
+msgid "Could not put any version back in place. Both versions are kept in %s."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:175
+msgid "Could not move the previous version back into place."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:289
+#: includes/class-autoany-rollback.php:320
+msgid "Could not create the rollback copy."
+msgstr ""
+
+#. translators: %s: file.
+#: includes/class-autoany-rollback.php:298
+#, php-format
+msgid "Could not copy %s for rollback."
+msgstr ""
+
+#: includes/class-autoany-rollback.php:303
+msgid "Could not write the rollback copy (disk full?)."
+msgstr ""
+
+#: includes/class-autoany-runner.php:75
+#: includes/class-autoany-runner.php:160
+msgid "The recipe was paused before the run finished."
+msgstr ""
+
+#: includes/class-autoany-runner.php:75
+#: includes/class-autoany-runner.php:156
+msgid "The recipe no longer exists."
+msgstr ""
+
+#: includes/class-autoany-runner.php:102
+msgid "Conditions not met."
+msgstr ""
+
+#: includes/class-autoany-runner.php:165
+msgid "The recipe was changed while this run was waiting."
+msgstr ""
+
+#: includes/class-autoany-runner.php:171
+msgid "The owner of this recipe is no longer an administrator, so it was not run."
+msgstr ""
+
+#. translators: 1: step number, 2: action label, 3: error.
+#: includes/class-autoany-runner.php:218
+#: includes/class-autoany-runner.php:272
+#, php-format
+msgid "Step %1$d (%2$s): %3$s"
+msgstr ""
+
+#. translators: %s: human time difference.
+#: includes/class-autoany-runner.php:239
+#, php-format
+msgid "Waiting %s"
+msgstr ""
+
+#: includes/class-autoany-runner.php:257
+msgid "The wait could not be scheduled, so the run stopped here."
+msgstr ""
+
+#. translators: %s: action id.
+#: includes/class-autoany-runner.php:308
+#, php-format
+msgid "Unknown action \"%s\"."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-autoany-runner.php:312
+#, php-format
+msgid "%s is not active."
+msgstr ""
+
+#: includes/class-autoany-runner.php:316
+#: includes/integrations/backups.php:75
+#: includes/integrations/updraftplus.php:47
+#: includes/integrations/wordfence.php:25
+msgid "On a multisite network this step only runs for recipes owned by a network administrator."
+msgstr ""
+
+#. translators: %d: step number.
+#: includes/class-autoany-runner.php:450
+#, php-format
+msgid "Step %d ended the PHP process (exit, die or a redirect in the code it called), so the run stopped there."
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-autoany-schedule.php:233
+#: assets/builder.js:230
+#, php-format,js-format
+msgid "Once on %s"
+msgstr ""
+
+#. translators: 1: weekdays, 2: time.
+#: includes/class-autoany-schedule.php:241
+#: assets/builder.js:236
+#, php-format,js-format
+msgid "Every %1$s at %2$s"
+msgstr ""
+
+#. translators: 1: day of month, 2: time.
+#: includes/class-autoany-schedule.php:244
+#: assets/builder.js:238
+#, php-format,js-format
+msgid "Monthly on day %1$d at %2$s"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: includes/class-autoany-schedule.php:252
+#: assets/builder.js:255
+#, php-format,js-format
+msgid "Every %d minute"
+msgid_plural "Every %d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours.
+#: includes/class-autoany-schedule.php:256
+#: assets/builder.js:258
+#, php-format,js-format
+msgid "Every %d hour"
+msgid_plural "Every %d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of weeks.
+#: includes/class-autoany-schedule.php:260
+#: assets/builder.js:261
+#, php-format,js-format
+msgid "Every %d week"
+msgid_plural "Every %d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days.
+#: includes/class-autoany-schedule.php:264
+#: assets/builder.js:264
+#, php-format,js-format
+msgid "Every %d day"
+msgid_plural "Every %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: interval such as "Every 3 days", 2: date and time of the first run.
+#: includes/class-autoany-schedule.php:268
+#: assets/builder.js:242
+#, php-format,js-format
+msgid "%1$s, from %2$s"
+msgstr ""
+
+#: includes/class-autoany-templates.php:24
+msgid "Update plugins and translations every Sunday at 03:00"
+msgstr ""
+
+#: includes/class-autoany-templates.php:25
+msgid "Updates plugins one by one; if an update breaks the site it is rolled back automatically and you get an email."
+msgstr ""
+
+#: includes/class-autoany-templates.php:51
+msgid "Back up with UpdraftPlus, then update plugins (Sundays 02:00)"
+msgstr ""
+
+#: includes/class-autoany-templates.php:52
+msgid "Takes a full UpdraftPlus backup, waits 45 minutes for it to finish, then updates plugins."
+msgstr ""
+
+#: includes/class-autoany-templates.php:85
+msgid "Wordfence scan every 3 days at 04:00"
+msgstr ""
+
+#: includes/class-autoany-templates.php:86
+msgid "Starts a Wordfence malware scan every 3 days. Change the number of days to whatever you like."
+msgstr ""
+
+#: includes/class-autoany-templates.php:101
+msgid "Share new posts and pages (webhook)"
+msgstr ""
+
+#: includes/class-autoany-templates.php:102
+msgid "Sends every newly published post or page to a webhook URL (e.g. Make, Zapier or n8n, which can post it to social networks). Add your URL before activating."
+msgstr ""
+
+#: includes/class-autoany-templates.php:126
+msgid "Email me when a page or post is published"
+msgstr ""
+
+#: includes/class-autoany-templates.php:127
+msgid "Sends an email with the title and link of each new post or page."
+msgstr ""
+
+#: includes/class-autoany-templates.php:143
+msgid "Forward Contact Form 7 submissions"
+msgstr ""
+
+#: includes/class-autoany-templates.php:144
+#: includes/class-autoany-templates.php:298
+msgid "Emails every submission (all fields) to extra recipients."
+msgstr ""
+
+#: includes/class-autoany-templates.php:160
+msgid "Clean up the database on the 1st of each month"
+msgstr ""
+
+#: includes/class-autoany-templates.php:161
+msgid "Removes expired transients, spam/trashed comments and keeps the last 5 revisions of each post."
+msgstr ""
+
+#: includes/class-autoany-templates.php:184
+msgid "Email me when a plugin is deactivated"
+msgstr ""
+
+#: includes/class-autoany-templates.php:185
+msgid "A security and maintenance alert: you hear about every plugin that is switched off, by anyone."
+msgstr ""
+
+#: includes/class-autoany-templates.php:186
+msgid "plugin deactivated"
+msgstr ""
+
+#: includes/class-autoany-templates.php:189
+msgid "Email me what was updated"
+msgstr ""
+
+#: includes/class-autoany-templates.php:190
+msgid "After WordPress, a plugin, a theme or translations are updated, by anyone or automatically, you get the list."
+msgstr ""
+
+#: includes/class-autoany-templates.php:191
+msgid "updated"
+msgstr ""
+
+#: includes/class-autoany-templates.php:194
+msgid "WooCommerce: email me every new order"
+msgstr ""
+
+#: includes/class-autoany-templates.php:195
+msgid "Order number, customer, items and total, with a link to the order."
+msgstr ""
+
+#: includes/class-autoany-templates.php:196
+msgid "new order"
+msgstr ""
+
+#: includes/class-autoany-templates.php:199
+msgid "WooCommerce: email me when a product runs low"
+msgstr ""
+
+#: includes/class-autoany-templates.php:200
+msgid "Product, SKU and the stock left, so you can reorder in time."
+msgstr ""
+
+#: includes/class-autoany-templates.php:201
+msgid "low stock"
+msgstr ""
+
+#: includes/class-autoany-templates.php:204
+msgid "UpdraftPlus: back up every night at 02:00"
+msgstr ""
+
+#: includes/class-autoany-templates.php:205
+msgid "A full UpdraftPlus backup (files and database) every night, sent to the remote storage set in UpdraftPlus."
+msgstr ""
+
+#: includes/class-autoany-templates.php:225
+msgid "Duplicator: back up every Saturday at 03:00"
+msgstr ""
+
+#: includes/class-autoany-templates.php:226
+msgid "Queues a Duplicator backup with its default template every week."
+msgstr ""
+
+#: includes/class-autoany-templates.php:245
+msgid "Duplicator: email me when a backup fails"
+msgstr ""
+
+#: includes/class-autoany-templates.php:246
+msgid "You hear at once when a backup could not be built, with the error."
+msgstr ""
+
+#: includes/class-autoany-templates.php:247
+msgid "backup failed"
+msgstr ""
+
+#: includes/class-autoany-templates.php:250
+msgid "Easy Digital Downloads: email me every purchase"
+msgstr ""
+
+#: includes/class-autoany-templates.php:251
+msgid "Customer, items and total of each completed purchase."
+msgstr ""
+
+#: includes/class-autoany-templates.php:252
+msgid "new purchase"
+msgstr ""
+
+#: includes/class-autoany-templates.php:255
+msgid "Paid Memberships Pro: email me every new membership"
+msgstr ""
+
+#: includes/class-autoany-templates.php:256
+msgid "Member, level and amount of each completed checkout."
+msgstr ""
+
+#: includes/class-autoany-templates.php:257
+msgid "new member"
+msgstr ""
+
+#: includes/class-autoany-templates.php:260
+msgid "Ultimate Member: email me when someone registers"
+msgstr ""
+
+#: includes/class-autoany-templates.php:261
+msgid "Name, email and account status of every new registration, so you can approve it quickly."
+msgstr ""
+
+#: includes/class-autoany-templates.php:262
+msgid "new registration"
+msgstr ""
+
+#: includes/class-autoany-templates.php:265
+msgid "Tutor LMS: congratulate students who complete a course"
+msgstr ""
+
+#: includes/class-autoany-templates.php:266
+#: includes/class-autoany-templates.php:271
+msgid "Emails the student when they complete a course. Edit the text before activating."
+msgstr ""
+
+#: includes/class-autoany-templates.php:267
+#: includes/class-autoany-templates.php:272
+msgid "Congratulations!"
+msgstr ""
+
+#: includes/class-autoany-templates.php:267
+#: includes/class-autoany-templates.php:272
+msgid "You completed the course"
+msgstr ""
+
+#: includes/class-autoany-templates.php:270
+msgid "LifterLMS: congratulate students who complete a course"
+msgstr ""
+
+#: includes/class-autoany-templates.php:275
+msgid "Simply Schedule Appointments: email me every booking"
+msgstr ""
+
+#: includes/class-autoany-templates.php:276
+msgid "Customer, time and appointment type of every new booking."
+msgstr ""
+
+#: includes/class-autoany-templates.php:277
+msgid "new booking"
+msgstr ""
+
+#: includes/class-autoany-templates.php:280
+msgid "bbPress: email me every new topic"
+msgstr ""
+
+#: includes/class-autoany-templates.php:281
+msgid "Forum, title, author and a link to each new topic, so you can moderate or answer it."
+msgstr ""
+
+#: includes/class-autoany-templates.php:282
+msgid "new topic"
+msgstr ""
+
+#. translators: %s: form plugin name.
+#: includes/class-autoany-templates.php:297
+#, php-format
+msgid "Forward %s submissions"
+msgstr ""
+
+#: includes/class-autoany-templates.php:366
+msgid "a newer version of this plugin"
+msgstr ""
+
+#: includes/class-autoany-templates.php:373
+msgid "a plugin"
+msgstr ""
+
+#: includes/class-autoany-templates.php:433
+msgid "Unknown template."
+msgstr ""
+
+#: includes/class-autoany-templates.php:436
+msgid "This template needs a plugin that is not active."
+msgstr ""
+
+#: includes/integrations/abilities.php:16
+msgid "Run a WordPress ability of any plugin"
+msgstr ""
+
+#: includes/integrations/abilities.php:17
+#: includes/integrations/content.php:200
+#: includes/integrations/core.php:176
+#: includes/integrations/send.php:137
+msgid "Any plugin"
+msgstr ""
+
+#: includes/integrations/abilities.php:21
+msgid "WordPress 6.9 or newer (Abilities API)"
+msgstr ""
+
+#: includes/integrations/abilities.php:33
+msgid "Input"
+msgstr ""
+
+#. translators: %s: ability.
+#: includes/integrations/abilities.php:42
+#, php-format
+msgid "Ability \"%s\" is not registered."
+msgstr ""
+
+#. translators: %s: ability.
+#: includes/integrations/abilities.php:59
+#, php-format
+msgid "Ran %s"
+msgstr ""
+
+#: includes/integrations/backups.php:35
+msgid "The recipe owner may not start this backup."
+msgstr ""
+
+#: includes/integrations/backups.php:64
+msgid "Not started: this recipe step already started this backup less than an hour ago."
+msgstr ""
+
+#: includes/integrations/backups.php:89
+msgid "BackWPup: run a backup job"
+msgstr ""
+
+#: includes/integrations/backups.php:99
+msgid "Job ID (BackWPup → Jobs)"
+msgstr ""
+
+#: includes/integrations/backups.php:108
+msgid "The recipe owner may not start BackWPup jobs."
+msgstr ""
+
+#. translators: %d: job id.
+#: includes/integrations/backups.php:113
+#, php-format
+msgid "BackWPup has no job %d."
+msgstr ""
+
+#: includes/integrations/backups.php:125
+msgid "A BackWPup job is already running."
+msgstr ""
+
+#. translators: %s: job name.
+#: includes/integrations/backups.php:136
+#, php-format
+msgid "BackWPup job \"%s\" started. It runs in the background."
+msgstr ""
+
+#: includes/integrations/backups.php:146
+msgid "BackWPup: a backup job finished"
+msgstr ""
+
+#: includes/integrations/backups.php:156
+msgid "Only this job ID (0 = any job)"
+msgstr ""
+
+#: includes/integrations/backups.php:192
+msgid "Duplicator: create a backup"
+msgstr ""
+
+#: includes/integrations/backups.php:201
+#: includes/integrations/site.php:189
+#: includes/integrations/updraftplus.php:30
+msgid "What"
+msgstr ""
+
+#: includes/integrations/backups.php:204
+msgid "As the default template says (with its filters)"
+msgstr ""
+
+#: includes/integrations/backups.php:205
+msgid "Whole site (files and database)"
+msgstr ""
+
+#: includes/integrations/backups.php:206
+#: includes/integrations/updraftplus.php:34
+msgid "Database only"
+msgstr ""
+
+#: includes/integrations/backups.php:226
+msgid "This Duplicator version does not offer its backup ability (it needs WordPress 6.9 or later)."
+msgstr ""
+
+#. translators: %d: backup id.
+#: includes/integrations/backups.php:235
+#, php-format
+msgid "Duplicator backup %d queued. Duplicator builds it in the background."
+msgstr ""
+
+#: includes/integrations/backups.php:258
+msgid "Duplicator: a backup was built"
+msgstr ""
+
+#: includes/integrations/backups.php:273
+msgid "Duplicator: a backup failed"
+msgstr ""
+
+#: includes/integrations/commerce.php:116
+msgid "Easy Digital Downloads: purchase completed"
+msgstr ""
+
+#: includes/integrations/commerce.php:132
+msgid "Easy Digital Downloads: order refunded"
+msgstr ""
+
+#: includes/integrations/commerce.php:141
+msgid "Only full refunds"
+msgstr ""
+
+#: includes/integrations/commerce.php:170
+msgid "Easy Digital Downloads: new customer"
+msgstr ""
+
+#: includes/integrations/commerce.php:204
+msgid "Easy Digital Downloads: create a discount code"
+msgstr ""
+
+#: includes/integrations/commerce.php:211
+msgid "Code (empty = random; letters, digits, - and _)"
+msgstr ""
+
+#: includes/integrations/commerce.php:215
+msgid "Name (empty = the code)"
+msgstr ""
+
+#: includes/integrations/commerce.php:220
+#: includes/integrations/woocommerce.php:178
+msgid "Discount type"
+msgstr ""
+
+#: includes/integrations/commerce.php:223
+#: includes/integrations/woocommerce.php:181
+msgid "Percentage"
+msgstr ""
+
+#: includes/integrations/commerce.php:224
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/integrations/commerce.php:230
+#: includes/integrations/core.php:557
+#: includes/integrations/woocommerce.php:188
+msgid "Amount"
+msgstr ""
+
+#: includes/integrations/commerce.php:236
+#: includes/integrations/woocommerce.php:193
+msgid "Expires after N days (0 = never)"
+msgstr ""
+
+#: includes/integrations/commerce.php:242
+#: includes/integrations/woocommerce.php:198
+msgid "Usage limit (0 = unlimited)"
+msgstr ""
+
+#: includes/integrations/commerce.php:248
+msgid "Once per customer"
+msgstr ""
+
+#: includes/integrations/commerce.php:253
+msgid "The recipe owner may not create discount codes."
+msgstr ""
+
+#: includes/integrations/commerce.php:256
+msgid "This version of Easy Digital Downloads cannot create discount codes this way."
+msgstr ""
+
+#: includes/integrations/commerce.php:261
+msgid "A discount code may only contain letters, digits, - and _ (at most 50)."
+msgstr ""
+
+#. translators: %s: discount code.
+#: includes/integrations/commerce.php:265
+#, php-format
+msgid "A discount with the code %s already exists."
+msgstr ""
+
+#: includes/integrations/commerce.php:270
+msgid "The discount amount must be a number above zero (and at most 100 for a percentage)."
+msgstr ""
+
+#: includes/integrations/commerce.php:288
+msgid "The discount code could not be saved."
+msgstr ""
+
+#. translators: %s: discount code.
+#: includes/integrations/commerce.php:292
+#, php-format
+msgid "Discount code %s created"
+msgstr ""
+
+#: includes/integrations/commerce.php:303
+msgid "Easy Digital Downloads: add a note to an order"
+msgstr ""
+
+#: includes/integrations/commerce.php:310
+#: includes/integrations/woocommerce.php:263
+#: includes/integrations/woocommerce.php:298
+msgid "Order ID (e.g. {{trigger.order_id}})"
+msgstr ""
+
+#: includes/integrations/commerce.php:315
+#: includes/integrations/woocommerce.php:268
+msgid "Note"
+msgstr ""
+
+#: includes/integrations/commerce.php:321
+#: includes/integrations/woocommerce.php:153
+msgid "The recipe owner may not edit orders."
+msgstr ""
+
+#. translators: %s: order id.
+#: includes/integrations/commerce.php:326
+#: includes/integrations/woocommerce.php:158
+#, php-format
+msgid "Order %s does not exist."
+msgstr ""
+
+#: includes/integrations/commerce.php:330
+msgid "The note is empty."
+msgstr ""
+
+#: includes/integrations/commerce.php:341
+msgid "The note could not be saved."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/integrations/commerce.php:345
+#: includes/integrations/woocommerce.php:283
+#, php-format
+msgid "Note added to order %s"
+msgstr ""
+
+#: includes/integrations/commerce.php:362
+msgid "Only for level ID (0 = any; Memberships → Settings → Levels)"
+msgstr ""
+
+#: includes/integrations/commerce.php:384
+msgid "Paid Memberships Pro: user gets a membership level"
+msgstr ""
+
+#: includes/integrations/commerce.php:412
+msgid "Paid Memberships Pro: membership cancelled or expired"
+msgstr ""
+
+#: includes/integrations/commerce.php:440
+msgid "Paid Memberships Pro: membership expired"
+msgstr ""
+
+#: includes/integrations/commerce.php:467
+msgid "Paid Memberships Pro: checkout completed"
+msgstr ""
+
+#: includes/integrations/commerce.php:508
+msgid "The recipe owner may not edit members."
+msgstr ""
+
+#: includes/integrations/commerce.php:515
+#: includes/integrations/commerce.php:756
+#: includes/integrations/content.php:735
+msgid "Administrators cannot be changed from a recipe."
+msgstr ""
+
+#: includes/integrations/commerce.php:521
+#: includes/integrations/commerce.php:729
+#: includes/integrations/content.php:714
+msgid "User ID (e.g. {{trigger.user.id}})"
+msgstr ""
+
+#: includes/integrations/commerce.php:528
+msgid "Paid Memberships Pro: give a user a membership level"
+msgstr ""
+
+#: includes/integrations/commerce.php:538
+msgid "Level ID (Memberships → Settings → Levels)"
+msgstr ""
+
+#: includes/integrations/commerce.php:540
+msgid "Paid Memberships Pro removes the other levels this user has in the same level group and cancels their subscriptions at the payment gateway, as when you change the level yourself."
+msgstr ""
+
+#. translators: %s: level id.
+#: includes/integrations/commerce.php:552
+#, php-format
+msgid "Membership level %s does not exist."
+msgstr ""
+
+#. translators: 1: user, 2: level name.
+#: includes/integrations/commerce.php:556
+#, php-format
+msgid "%1$s already has the level %2$s"
+msgstr ""
+
+#: includes/integrations/commerce.php:559
+msgid "Paid Memberships Pro could not change the level."
+msgstr ""
+
+#. translators: 1: user, 2: level name.
+#: includes/integrations/commerce.php:562
+#, php-format
+msgid "%1$s now has the level %2$s"
+msgstr ""
+
+#: includes/integrations/commerce.php:570
+msgid "Paid Memberships Pro: cancel a membership"
+msgstr ""
+
+#: includes/integrations/commerce.php:580
+msgid "Level ID (0 = every level the user has)"
+msgstr ""
+
+#: includes/integrations/commerce.php:581
+msgid "Paid Memberships Pro also cancels the matching subscription at the payment gateway, as when you cancel it yourself."
+msgstr ""
+
+#: includes/integrations/commerce.php:590
+msgid "This version of Paid Memberships Pro cannot cancel memberships this way."
+msgstr ""
+
+#. translators: %s: user login.
+#: includes/integrations/commerce.php:600
+#, php-format
+msgid "%s has no such membership to cancel"
+msgstr ""
+
+#: includes/integrations/commerce.php:609
+msgid "Paid Memberships Pro could not cancel the membership."
+msgstr ""
+
+#. translators: 1: user login, 2: level names.
+#: includes/integrations/commerce.php:612
+#, php-format
+msgid "Cancelled for %1$s: %2$s"
+msgstr ""
+
+#: includes/integrations/commerce.php:627
+#: includes/integrations/site.php:463
+msgid "Approved"
+msgstr ""
+
+#: includes/integrations/commerce.php:628
+msgid "Pending administrator review"
+msgstr ""
+
+#: includes/integrations/commerce.php:629
+msgid "Waiting for email confirmation"
+msgstr ""
+
+#: includes/integrations/commerce.php:630
+msgid "Inactive"
+msgstr ""
+
+#: includes/integrations/commerce.php:631
+msgid "Rejected"
+msgstr ""
+
+#: includes/integrations/commerce.php:637
+msgid "Ultimate Member: user registers"
+msgstr ""
+
+#: includes/integrations/commerce.php:647
+msgid "Only for registration form ID (0 = any; Ultimate Member → Forms)"
+msgstr ""
+
+#: includes/integrations/commerce.php:673
+msgid "Ultimate Member: user is approved"
+msgstr ""
+
+#: includes/integrations/commerce.php:688
+msgid "Ultimate Member: account status changes"
+msgstr ""
+
+#: includes/integrations/commerce.php:698
+msgid "Only when the new status is"
+msgstr ""
+
+#: includes/integrations/commerce.php:700
+msgid "Any status"
+msgstr ""
+
+#: includes/integrations/commerce.php:721
+msgid "Ultimate Member: approve, reject or deactivate a user"
+msgstr ""
+
+#: includes/integrations/commerce.php:735
+msgid "Do this"
+msgstr ""
+
+#: includes/integrations/commerce.php:738
+msgid "Approve"
+msgstr ""
+
+#: includes/integrations/commerce.php:739
+msgid "Reject (only users pending review)"
+msgstr ""
+
+#: includes/integrations/commerce.php:740
+msgid "Put back to pending review"
+msgstr ""
+
+#: includes/integrations/commerce.php:741
+#: includes/integrations/core.php:758
+msgid "Deactivate"
+msgstr ""
+
+#: includes/integrations/commerce.php:742
+msgid "Reactivate"
+msgstr ""
+
+#: includes/integrations/commerce.php:744
+msgid "Ultimate Member sends its usual email for the change, if that email is turned on."
+msgstr ""
+
+#: includes/integrations/commerce.php:749
+msgid "The recipe owner may not edit users."
+msgstr ""
+
+#: includes/integrations/commerce.php:768
+msgid "This version of Ultimate Member cannot change the account status this way."
+msgstr ""
+
+#. translators: 1: user login, 2: current status.
+#: includes/integrations/commerce.php:773
+#, php-format
+msgid "Ultimate Member did not allow this change for %1$s (current status: %2$s)."
+msgstr ""
+
+#. translators: 1: user login, 2: old status, 3: new status.
+#: includes/integrations/commerce.php:778
+#, php-format
+msgid "%1$s: %2$s → %3$s"
+msgstr ""
+
+#: includes/integrations/community.php:106
+msgid "BuddyPress: member activated their account"
+msgstr ""
+
+#: includes/integrations/community.php:128
+msgid "BuddyPress: member posted a profile (site-wide) activity update"
+msgstr ""
+
+#: includes/integrations/community.php:133
+#: includes/integrations/community.php:248
+msgid "BuddyPress (Activity Streams component)"
+msgstr ""
+
+#: includes/integrations/community.php:153
+msgid "BuddyPress: member posted an update in a group"
+msgstr ""
+
+#: includes/integrations/community.php:160
+msgid "BuddyPress (Activity Streams and User Groups components)"
+msgstr ""
+
+#: includes/integrations/community.php:164
+#: includes/integrations/community.php:219
+msgid "Only for this group ID (0 = any group)"
+msgstr ""
+
+#: includes/integrations/community.php:197
+msgid "BuddyPress: member joined a group"
+msgstr ""
+
+#: includes/integrations/community.php:205
+#: includes/integrations/community.php:324
+msgid "BuddyPress (User Groups component)"
+msgstr ""
+
+#: includes/integrations/community.php:209
+msgid "How the member joined"
+msgstr ""
+
+#: includes/integrations/community.php:212
+msgid "Joined a public group (or was added by a step)"
+msgstr ""
+
+#: includes/integrations/community.php:213
+msgid "Accepted an invitation (private and hidden groups)"
+msgstr ""
+
+#: includes/integrations/community.php:214
+msgid "Membership request accepted (private groups)"
+msgstr ""
+
+#: includes/integrations/community.php:245
+msgid "BuddyPress: post an activity update"
+msgstr ""
+
+#: includes/integrations/community.php:252
+#: includes/integrations/community.php:481
+msgid "Text"
+msgstr ""
+
+#: includes/integrations/community.php:258
+msgid "Post as user ID (0 = the recipe owner)"
+msgstr ""
+
+#: includes/integrations/community.php:259
+msgid "Posting in the name of another member needs the BuddyPress moderator right."
+msgstr ""
+
+#. translators: %d: user id.
+#: includes/integrations/community.php:266
+#, php-format
+msgid "User %d does not exist."
+msgstr ""
+
+#: includes/integrations/community.php:269
+msgid "The recipe owner may not post activity updates for this member."
+msgstr ""
+
+#: includes/integrations/community.php:272
+msgid "The activity update is empty."
+msgstr ""
+
+#: includes/integrations/community.php:307
+msgid "BuddyPress did not save the activity update (is the member marked as a spammer?)."
+msgstr ""
+
+#: includes/integrations/community.php:310
+msgid "Activity update posted"
+msgstr ""
+
+#: includes/integrations/community.php:321
+msgid "BuddyPress: add a member to a group"
+msgstr ""
+
+#: includes/integrations/community.php:330
+msgid "Group ID (Groups in the dashboard)"
+msgstr ""
+
+#: includes/integrations/community.php:335
+msgid "User ID of the member (e.g. {{trigger.user_id}})"
+msgstr ""
+
+#. translators: %d: group id.
+#: includes/integrations/community.php:343
+#, php-format
+msgid "Group %d does not exist."
+msgstr ""
+
+#: includes/integrations/community.php:347
+msgid "The recipe owner may not manage the members of this group."
+msgstr ""
+
+#. translators: %s: user id.
+#: includes/integrations/community.php:352
+#: includes/integrations/content.php:165
+#: includes/integrations/learning.php:69
+#, php-format
+msgid "User %s does not exist."
+msgstr ""
+
+#. translators: 1: user name, 2: group name.
+#: includes/integrations/community.php:356
+#, php-format
+msgid "%1$s is banned from %2$s."
+msgstr ""
+
+#. translators: 1: user name, 2: group name.
+#: includes/integrations/community.php:361
+#, php-format
+msgid "%1$s was already a member of %2$s"
+msgstr ""
+
+#: includes/integrations/community.php:365
+msgid "BuddyPress did not add the member to the group."
+msgstr ""
+
+#. translators: 1: user name, 2: group name.
+#: includes/integrations/community.php:369
+#, php-format
+msgid "%1$s added to %2$s"
+msgstr ""
+
+#: includes/integrations/community.php:399
+msgid "Only in this forum ID (0 = any forum)"
+msgstr ""
+
+#: includes/integrations/community.php:410
+msgid "bbPress: new topic"
+msgstr ""
+
+#: includes/integrations/community.php:435
+msgid "bbPress: new reply"
+msgstr ""
+
+#: includes/integrations/community.php:463
+msgid "bbPress: create a topic"
+msgstr ""
+
+#: includes/integrations/community.php:471
+msgid "Forum ID (Forums in the dashboard)"
+msgstr ""
+
+#: includes/integrations/community.php:476
+#: includes/integrations/content.php:399
+#: includes/integrations/events.php:109
+msgid "Title"
+msgstr ""
+
+#: includes/integrations/community.php:490
+#: includes/integrations/content.php:213
+#: includes/integrations/events.php:148
+#: includes/integrations/form-builder.php:752
+#: includes/integrations/pages.php:207
+#: includes/integrations/pages.php:449
+#: includes/integrations/pages.php:488
+msgid "Published"
+msgstr ""
+
+#: includes/integrations/community.php:491
+#: includes/integrations/content.php:211
+#: includes/integrations/events.php:146
+#: includes/integrations/pages.php:205
+#: includes/integrations/pages.php:451
+#: includes/integrations/pages.php:486
+msgid "Pending review"
+msgstr ""
+
+#. translators: %d: forum id.
+#: includes/integrations/community.php:500
+#, php-format
+msgid "Forum %d does not exist."
+msgstr ""
+
+#: includes/integrations/community.php:504
+msgid "The recipe owner may not create topics in this forum."
+msgstr ""
+
+#: includes/integrations/community.php:507
+msgid "This forum is a category: topics go into the forums inside it."
+msgstr ""
+
+#: includes/integrations/community.php:518
+msgid "The topic needs a title and a text."
+msgstr ""
+
+#: includes/integrations/community.php:532
+msgid "bbPress did not create the topic."
+msgstr ""
+
+#. translators: %s: topic title.
+#: includes/integrations/community.php:536
+#, php-format
+msgid "Topic \"%s\" created"
+msgstr ""
+
+#: includes/integrations/contact-form-7.php:16
+msgid "Contact Form 7: form submitted"
+msgstr ""
+
+#: includes/integrations/contact-form-7.php:17
+#: includes/integrations/form-builder.php:702
+#: includes/integrations/forms.php:74
+msgid "Forms"
+msgstr ""
+
+#: includes/integrations/contact-form-7.php:26
+#: includes/integrations/forms.php:90
+#: includes/integrations/forms.php:131
+msgid "Form"
+msgstr ""
+
+#: includes/integrations/content-tools.php:64
+msgid "Set an ACF field"
+msgstr ""
+
+#: includes/integrations/content-tools.php:73
+msgid "Field of"
+msgstr ""
+
+#: includes/integrations/content-tools.php:76
+msgid "A post or page"
+msgstr ""
+
+#: includes/integrations/content-tools.php:77
+msgid "A user"
+msgstr ""
+
+#: includes/integrations/content-tools.php:82
+msgid "Post or user ID (e.g. {{trigger.post.id}})"
+msgstr ""
+
+#: includes/integrations/content-tools.php:88
+msgid "Field name (or field key, field_…)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:89
+msgid "The field must belong to a field group shown on that post or user."
+msgstr ""
+
+#: includes/integrations/content-tools.php:94
+msgid "Value (text, number, or a JSON list for fields with several choices)"
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/integrations/content-tools.php:130
+#, php-format
+msgid "There is no ACF field \"%s\" for this post or user."
+msgstr ""
+
+#. translators: 1: field label or name, 2: post or user id.
+#: includes/integrations/content-tools.php:140
+#, php-format
+msgid "Set the ACF field \"%1$s\" on %2$s"
+msgstr ""
+
+#. translators: %s: post type.
+#: includes/integrations/content-tools.php:155
+#, php-format
+msgid "Polylang does not translate the post type \"%s\"."
+msgstr ""
+
+#: includes/integrations/content-tools.php:163
+msgid "Set the language of a post"
+msgstr ""
+
+#: includes/integrations/content-tools.php:170
+#: includes/integrations/content-tools.php:222
+#: includes/integrations/content.php:600
+#: includes/integrations/content.php:647
+msgid "Post ID"
+msgstr ""
+
+#: includes/integrations/content-tools.php:176
+msgid "Language code (e.g. en, de; Languages → Languages)"
+msgstr ""
+
+#. translators: %s: language code.
+#: includes/integrations/content-tools.php:192
+#, php-format
+msgid "Polylang has no language \"%s\"."
+msgstr ""
+
+#. translators: 1: post id, 2: language code, 3: post id.
+#: includes/integrations/content-tools.php:198
+#, php-format
+msgid "Post #%1$d already has a translation in \"%2$s\" (#%3$d)."
+msgstr ""
+
+#. translators: 1: post id, 2: language code.
+#: includes/integrations/content-tools.php:205
+#, php-format
+msgid "Set the language of #%1$d to %2$s"
+msgstr ""
+
+#: includes/integrations/content-tools.php:215
+msgid "Link two posts as translations of each other"
+msgstr ""
+
+#: includes/integrations/content-tools.php:227
+msgid "ID of its translation (e.g. {{steps.1.id}})"
+msgstr ""
+
+#: includes/integrations/content-tools.php:229
+msgid "Both posts need a language first, and the languages must differ. Other translations of the first post stay linked."
+msgstr ""
+
+#: includes/integrations/content-tools.php:242
+msgid "Translations must be two different posts of the same type."
+msgstr ""
+
+#: includes/integrations/content-tools.php:253
+msgid "Both posts need a language, and the two languages must differ."
+msgstr ""
+
+#. translators: %d: post id.
+#: includes/integrations/content-tools.php:258
+#: includes/integrations/content.php:80
+#, php-format
+msgid "The recipe owner may not edit post %d."
+msgstr ""
+
+#. translators: 1: post id, 2: language code, 3: post id, 4: language code.
+#: includes/integrations/content-tools.php:267
+#, php-format
+msgid "Linked #%1$d (%2$s) and #%3$d (%4$s) as translations"
+msgstr ""
+
+#: includes/integrations/content-tools.php:283
+msgid "Add a redirect"
+msgstr ""
+
+#: includes/integrations/content-tools.php:291
+msgid "Source URL path (e.g. /old-page/)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:292
+msgid "As in Redirection, paths start at the domain root: on a site in a subfolder, include the folder. A full address of this site also works. A source that already has a redirect is refused, and one recipe adds at most 50 redirects a day."
+msgstr ""
+
+#: includes/integrations/content-tools.php:297
+msgid "Target URL (a full address, or a path from the domain root such as /new-page/)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:302
+msgid "Type"
+msgstr ""
+
+#: includes/integrations/content-tools.php:305
+msgid "301 Moved permanently"
+msgstr ""
+
+#: includes/integrations/content-tools.php:306
+msgid "302 Found (temporary)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:307
+msgid "307 Temporary redirect"
+msgstr ""
+
+#: includes/integrations/content-tools.php:308
+msgid "308 Permanent redirect"
+msgstr ""
+
+#: includes/integrations/content-tools.php:314
+msgid "Group ID (Tools → Redirection → Groups; 0 = the first group)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:318
+msgid "Title (optional)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:322
+msgid "Also when the source is an existing page or post"
+msgstr ""
+
+#: includes/integrations/content-tools.php:323
+msgid "Off: a source that is still a live page is refused, so a recipe cannot hide your content."
+msgstr ""
+
+#: includes/integrations/content-tools.php:328
+msgid "This version of Redirection cannot be changed from a recipe."
+msgstr ""
+
+#: includes/integrations/content-tools.php:331
+msgid "The recipe owner may not add redirects in Redirection."
+msgstr ""
+
+#: includes/integrations/content-tools.php:336
+msgid "The source URL is not valid."
+msgstr ""
+
+#: includes/integrations/content-tools.php:342
+msgid "The source must be an address on this site."
+msgstr ""
+
+#: includes/integrations/content-tools.php:348
+msgid "The home page and WordPress' own addresses cannot be redirected from a recipe."
+msgstr ""
+
+#: includes/integrations/content-tools.php:352
+msgid "The source is an existing page or post. Tick \"Also when the source is an existing page or post\" to redirect it anyway."
+msgstr ""
+
+#: includes/integrations/content-tools.php:360
+msgid "The target must be a full http or https address or a path on this site."
+msgstr ""
+
+#. translators: %s: source path.
+#: includes/integrations/content-tools.php:366
+#, php-format
+msgid "There already is a redirect for %s."
+msgstr ""
+
+#: includes/integrations/content-tools.php:375
+msgid "This recipe already added 50 redirects today; more are refused until tomorrow."
+msgstr ""
+
+#. translators: %s: error from Redirection.
+#: includes/integrations/content-tools.php:397
+#, php-format
+msgid "Redirection refused the redirect: %s"
+msgstr ""
+
+#. translators: 1: source path, 2: target URL, 3: HTTP status code.
+#: includes/integrations/content-tools.php:403
+#, php-format
+msgid "Redirect %1$s → %2$s (%3$d)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:413
+msgid "Redirection logged a 404 error"
+msgstr ""
+
+#: includes/integrations/content-tools.php:422
+msgid "Only when the URL contains (empty = every 404)"
+msgstr ""
+
+#: includes/integrations/content-tools.php:423
+msgid "Redirection must log 404 errors (Redirection → Options → 404 Logs). Bots cause many 404s: a filter keeps the recipe from running for each one."
+msgstr ""
+
+#. translators: %s: post id.
+#: includes/integrations/content.php:76
+#: includes/integrations/site.php:571
+#, php-format
+msgid "Post %s does not exist."
+msgstr ""
+
+#: includes/integrations/content.php:100
+msgid "The slug has no usable characters."
+msgstr ""
+
+#. translators: %s: the date as typed.
+#: includes/integrations/content.php:108
+#, php-format
+msgid "The date \"%s\" is not valid; use YYYY-MM-DD HH:MM."
+msgstr ""
+
+#. translators: %d: post id.
+#: includes/integrations/content.php:121
+#, php-format
+msgid "Post %d cannot be the parent here."
+msgstr ""
+
+#. translators: %s: template file.
+#: includes/integrations/content.php:132
+#, php-format
+msgid "The active theme has no page template \"%s\" for this kind of content."
+msgstr ""
+
+#. translators: %d: user id.
+#: includes/integrations/content.php:169
+#, php-format
+msgid "The recipe owner may not change user %d."
+msgstr ""
+
+#: includes/integrations/content.php:198
+#: includes/integrations/core.php:174
+#: includes/integrations/pages.php:202
+#: includes/integrations/site.php:100
+msgid "Content"
+msgstr ""
+
+#: includes/integrations/content.php:199
+#: includes/integrations/core.php:175
+#: includes/integrations/site.php:101
+msgid "Users"
+msgstr ""
+
+#: includes/integrations/content.php:204
+#: includes/integrations/core.php:183
+msgid "Post types (empty = posts and pages)"
+msgstr ""
+
+#: includes/integrations/content.php:209
+#: includes/integrations/site.php:102
+msgid "— keep —"
+msgstr ""
+
+#: includes/integrations/content.php:210
+#: includes/integrations/events.php:145
+#: includes/integrations/form-builder.php:751
+#: includes/integrations/pages.php:204
+#: includes/integrations/pages.php:450
+#: includes/integrations/pages.php:485
+msgid "Draft"
+msgstr ""
+
+#: includes/integrations/content.php:212
+#: includes/integrations/events.php:147
+#: includes/integrations/pages.php:206
+#: includes/integrations/pages.php:452
+#: includes/integrations/pages.php:487
+msgid "Private"
+msgstr ""
+
+#: includes/integrations/content.php:214
+#: includes/integrations/pages.php:454
+#: includes/integrations/site.php:466
+msgid "Trash"
+msgstr ""
+
+#: includes/integrations/content.php:222
+msgid "Post status changes (e.g. draft → pending)"
+msgstr ""
+
+#: includes/integrations/content.php:230
+msgid "From status (empty = any)"
+msgstr ""
+
+#: includes/integrations/content.php:235
+msgid "To status (empty = any)"
+msgstr ""
+
+#: includes/integrations/content.php:261
+msgid "Post or page is moved to the trash"
+msgstr ""
+
+#: includes/integrations/content.php:279
+msgid "Post or page is permanently deleted"
+msgstr ""
+
+#: includes/integrations/content.php:298
+msgid "User role changes"
+msgstr ""
+
+#: includes/integrations/content.php:305
+msgid "Only when the new role is (none ticked = any)"
+msgstr ""
+
+#: includes/integrations/content.php:327
+msgid "Comment is approved"
+msgstr ""
+
+#: includes/integrations/content.php:354
+msgid "A plugin setting changes"
+msgstr ""
+
+#: includes/integrations/content.php:361
+#: includes/integrations/core.php:678
+msgid "Option name"
+msgstr ""
+
+#: includes/integrations/content.php:387
+msgid "Create a post or page"
+msgstr ""
+
+#: includes/integrations/content.php:393
+#: includes/integrations/pages.php:439
+msgid "Post type"
+msgstr ""
+
+#: includes/integrations/content.php:404
+msgid "Content (HTML, tokens allowed)"
+msgstr ""
+
+#: includes/integrations/content.php:414
+msgid "Categories (names, comma separated)"
+msgstr ""
+
+#: includes/integrations/content.php:418
+msgid "Tags (comma separated)"
+msgstr ""
+
+#: includes/integrations/content.php:422
+msgid "Slug (empty = from the title)"
+msgstr ""
+
+#: includes/integrations/content.php:426
+msgid "Publish date (YYYY-MM-DD HH:MM, site time zone; empty = now)"
+msgstr ""
+
+#: includes/integrations/content.php:427
+msgid "A date in the future with the status \"Published\" schedules the post: WordPress publishes it at that time."
+msgstr ""
+
+#: includes/integrations/content.php:431
+msgid "Parent page ID (0 = none)"
+msgstr ""
+
+#: includes/integrations/content.php:435
+msgid "Excerpt"
+msgstr ""
+
+#: includes/integrations/content.php:440
+msgid "Page template (empty = default)"
+msgstr ""
+
+#: includes/integrations/content.php:445
+msgid "Featured image (media ID, 0 = none)"
+msgstr ""
+
+#. translators: %s: post type.
+#: includes/integrations/content.php:452
+#: includes/integrations/pages.php:499
+#, php-format
+msgid "Post type \"%s\" does not exist."
+msgstr ""
+
+#: includes/integrations/content.php:455
+#: includes/integrations/form-builder.php:807
+#: includes/integrations/pages.php:258
+msgid "The recipe owner may not create this kind of content."
+msgstr ""
+
+#. translators: 1: post id, 2: title.
+#: includes/integrations/content.php:491
+#, php-format
+msgid "Created #%1$d \"%2$s\""
+msgstr ""
+
+#: includes/integrations/content.php:504
+msgid "Change a post or page (title, content, status)"
+msgstr ""
+
+#: includes/integrations/content.php:509
+#: includes/integrations/seo.php:237
+msgid "Post ID (e.g. {{trigger.post.id}})"
+msgstr ""
+
+#: includes/integrations/content.php:514
+msgid "New title (empty = keep)"
+msgstr ""
+
+#: includes/integrations/content.php:518
+msgid "New content (empty = keep)"
+msgstr ""
+
+#: includes/integrations/content.php:522
+#: includes/integrations/woocommerce.php:304
+msgid "New status"
+msgstr ""
+
+#: includes/integrations/content.php:528
+msgid "New slug (empty = keep)"
+msgstr ""
+
+#: includes/integrations/content.php:532
+msgid "New publish date (YYYY-MM-DD HH:MM; empty = keep)"
+msgstr ""
+
+#: includes/integrations/content.php:542
+msgid "The recipe owner may not trash this post."
+msgstr ""
+
+#. translators: %d: post id.
+#: includes/integrations/content.php:546
+#, php-format
+msgid "Moved #%d to the trash"
+msgstr ""
+
+#: includes/integrations/content.php:557
+#: includes/integrations/content.php:574
+msgid "The recipe owner may not publish this post."
+msgstr ""
+
+#. translators: 1: comment id, 2: what was done.
+#: includes/integrations/content.php:577
+#: includes/integrations/pages.php:506
+#: includes/integrations/site.php:401
+#: includes/integrations/site.php:515
+msgid "Nothing to change."
+msgstr ""
+
+#. translators: %d: post id.
+#: includes/integrations/content.php:585
+#, php-format
+msgid "Updated #%d"
+msgstr ""
+
+#: includes/integrations/content.php:595
+msgid "Set a custom field (post meta)"
+msgstr ""
+
+#: includes/integrations/content.php:606
+#: includes/integrations/content.php:758
+msgid "Meta key"
+msgstr ""
+
+#: includes/integrations/content.php:611
+#: includes/integrations/content.php:763
+msgid "Value (text, number or JSON)"
+msgstr ""
+
+#: includes/integrations/content.php:615
+msgid "Delete the field instead"
+msgstr ""
+
+#: includes/integrations/content.php:625
+msgid "This meta key cannot be set from a recipe."
+msgstr ""
+
+#. translators: 1: key, 2: post id.
+#: includes/integrations/content.php:630
+#, php-format
+msgid "Deleted %1$s on #%2$d"
+msgstr ""
+
+#. translators: 1: key, 2: post id.
+#: includes/integrations/content.php:634
+#, php-format
+msgid "Set %1$s on #%2$d"
+msgstr ""
+
+#: includes/integrations/content.php:642
+msgid "Set categories, tags or other terms"
+msgstr ""
+
+#: includes/integrations/content.php:653
+msgid "Taxonomy"
+msgstr ""
+
+#: includes/integrations/content.php:659
+msgid "Terms (names, comma separated)"
+msgstr ""
+
+#: includes/integrations/content.php:664
+msgid "Add to the existing terms (off = replace them)"
+msgstr ""
+
+#. translators: %s: taxonomy.
+#: includes/integrations/content.php:676
+#, php-format
+msgid "Taxonomy \"%s\" does not apply to this post."
+msgstr ""
+
+#: includes/integrations/content.php:679
+msgid "The recipe owner may not assign these terms."
+msgstr ""
+
+#. translators: 1: count, 2: taxonomy, 3: post id.
+#: includes/integrations/content.php:700
+#, php-format
+msgid "%1$d %2$s terms on #%3$d"
+msgstr ""
+
+#: includes/integrations/content.php:708
+msgid "Change a user role"
+msgstr ""
+
+#: includes/integrations/content.php:720
+msgid "New role"
+msgstr ""
+
+#: includes/integrations/content.php:732
+msgid "This role cannot be given from a recipe."
+msgstr ""
+
+#. translators: 1: user, 2: role.
+#: includes/integrations/content.php:739
+#, php-format
+msgid "%1$s is now %2$s"
+msgstr ""
+
+#: includes/integrations/content.php:747
+msgid "Set a user field (user meta)"
+msgstr ""
+
+#: includes/integrations/content.php:752
+msgid "User ID"
+msgstr ""
+
+#: includes/integrations/content.php:773
+msgid "This user field cannot be set from a recipe."
+msgstr ""
+
+#. translators: 1: key, 2: user.
+#: includes/integrations/content.php:777
+#, php-format
+msgid "Set %1$s for %2$s"
+msgstr ""
+
+#: includes/integrations/core.php:173
+msgid "Time"
+msgstr ""
+
+#: includes/integrations/core.php:177
+#: includes/integrations/form-builder.php:135
+#: includes/integrations/form-builder.php:421
+#: includes/integrations/form-builder.php:495
+#: includes/integrations/form-builder.php:594
+#: includes/integrations/form-builder.php:679
+#: includes/integrations/send.php:81
+msgid "Send"
+msgstr ""
+
+#: includes/integrations/core.php:178
+msgid "Flow"
+msgstr ""
+
+#: includes/integrations/core.php:179
+#: includes/integrations/site.php:99
+msgid "Site"
+msgstr ""
+
+#: includes/integrations/core.php:192
+msgid "On a schedule"
+msgstr ""
+
+#: includes/integrations/core.php:198
+msgid "Repeat"
+msgstr ""
+
+#: includes/integrations/core.php:201
+msgid "Once"
+msgstr ""
+
+#: includes/integrations/core.php:202
+msgid "Every N minutes/hours/days/weeks"
+msgstr ""
+
+#: includes/integrations/core.php:203
+msgid "On weekdays at a time"
+msgstr ""
+
+#: includes/integrations/core.php:204
+msgid "Monthly on a day"
+msgstr ""
+
+#: includes/integrations/core.php:209
+#: assets/builder.js:317
+msgid "Start / first run (site time zone)"
+msgstr ""
+
+#: includes/integrations/core.php:210
+msgid "For \"Every N\", the first run; later runs keep this time of day."
+msgstr ""
+
+#: includes/integrations/core.php:214
+msgid "Every"
+msgstr ""
+
+#: includes/integrations/core.php:215
+msgid "The shortest interval is 5 minutes."
+msgstr ""
+
+#: includes/integrations/core.php:221
+#: includes/integrations/core.php:564
+msgid "Unit"
+msgstr ""
+
+#: includes/integrations/core.php:224
+#: includes/integrations/core.php:567
+msgid "minutes"
+msgstr ""
+
+#: includes/integrations/core.php:225
+#: includes/integrations/core.php:568
+msgid "hours"
+msgstr ""
+
+#: includes/integrations/core.php:226
+#: includes/integrations/core.php:569
+msgid "days"
+msgstr ""
+
+#: includes/integrations/core.php:227
+#: includes/integrations/core.php:570
+msgid "weeks"
+msgstr ""
+
+#: includes/integrations/core.php:233
+#: assets/builder.js:320
+msgid "Weekdays"
+msgstr ""
+
+#: includes/integrations/core.php:239
+msgid "Time (HH:MM)"
+msgstr ""
+
+#: includes/integrations/core.php:245
+msgid "Day of month"
+msgstr ""
+
+#: includes/integrations/core.php:251
+msgid "Stop after (optional)"
+msgstr ""
+
+#: includes/integrations/core.php:262
+msgid "Only when I click \"Run now\""
+msgstr ""
+
+#: includes/integrations/core.php:271
+msgid "Post or page is published"
+msgstr ""
+
+#: includes/integrations/core.php:291
+msgid "Published post or page is updated"
+msgstr ""
+
+#: includes/integrations/core.php:311
+msgid "New user registers"
+msgstr ""
+
+#: includes/integrations/core.php:324
+msgid "User logs in"
+msgstr ""
+
+#: includes/integrations/core.php:343
+msgid "New comment"
+msgstr ""
+
+#: includes/integrations/core.php:374
+msgid "When any hook of any plugin runs"
+msgstr ""
+
+#: includes/integrations/core.php:386
+msgid "Hook name (see Discover)"
+msgstr ""
+
+#: includes/integrations/core.php:392
+msgid "Number of arguments to capture"
+msgstr ""
+
+#: includes/integrations/core.php:414
+msgid "A plugin is activated"
+msgstr ""
+
+#: includes/integrations/core.php:434
+msgid "To (comma separated; a token from trigger data must hold exactly one address)"
+msgstr ""
+
+#: includes/integrations/core.php:441
+msgid "Subject"
+msgstr ""
+
+#: includes/integrations/core.php:446
+msgid "Message (HTML, tokens allowed)"
+msgstr ""
+
+#: includes/integrations/core.php:452
+msgid "No valid recipient."
+msgstr ""
+
+#. translators: %d: number of recipients.
+#: includes/integrations/core.php:456
+#, php-format
+msgid "Not sent: %d recipients is more than the limit of 50 per email."
+msgstr ""
+
+#: includes/integrations/core.php:460
+msgid "WordPress could not send the email."
+msgstr ""
+
+#. translators: %s: where the message went (email addresses or a chat).
+#: includes/integrations/core.php:464
+#: includes/integrations/send.php:127
+#, php-format
+msgid "Sent to %s"
+msgstr ""
+
+#: includes/integrations/core.php:473
+msgid "Send a webhook (HTTP request)"
+msgstr ""
+
+#: includes/integrations/core.php:478
+msgid "URL"
+msgstr ""
+
+#: includes/integrations/core.php:483
+#: includes/integrations/send.php:143
+msgid "Method"
+msgstr ""
+
+#: includes/integrations/core.php:494
+msgid "JSON body (empty = the trigger data)"
+msgstr ""
+
+#: includes/integrations/core.php:500
+msgid "Invalid or not allowed URL."
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: includes/integrations/core.php:526
+#, php-format
+msgid "The server answered HTTP %d."
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: includes/integrations/core.php:530
+#, php-format
+msgid "HTTP %d"
+msgstr ""
+
+#: includes/integrations/core.php:541
+#: includes/integrations/core.php:547
+msgid "Wait"
+msgstr ""
+
+#: includes/integrations/core.php:550
+msgid "for a while"
+msgstr ""
+
+#: includes/integrations/core.php:551
+msgid "until a time of day"
+msgstr ""
+
+#: includes/integrations/core.php:577
+msgid "Time (site time zone)"
+msgstr ""
+
+#: includes/integrations/core.php:579
+msgid "The run continues at the next time the clock shows this time: today if it is still ahead, otherwise tomorrow."
+msgstr ""
+
+#: includes/integrations/core.php:590
+msgid "Run a scheduled task of any plugin now"
+msgstr ""
+
+#: includes/integrations/core.php:597
+msgid "Scheduled task"
+msgstr ""
+
+#. translators: %s: hook.
+#: includes/integrations/core.php:606
+#, php-format
+msgid "No scheduled task \"%s\" is registered on this site."
+msgstr ""
+
+#. translators: %s: hook.
+#: includes/integrations/core.php:610
+#, php-format
+msgid "The plugin that owns \"%s\" is not active."
+msgstr ""
+
+#. translators: 1: hook, 2: plugin names.
+#: includes/integrations/core.php:615
+#: includes/integrations/core.php:662
+#, php-format
+msgid "Ran %1$s (%2$s)"
+msgstr ""
+
+#: includes/integrations/core.php:624
+msgid "Run an action hook of any plugin"
+msgstr ""
+
+#: includes/integrations/core.php:631
+msgid "Action hook"
+msgstr ""
+
+#: includes/integrations/core.php:637
+msgid "Arguments (JSON array)"
+msgstr ""
+
+#. translators: %s: hook.
+#: includes/integrations/core.php:644
+#, php-format
+msgid "The hook \"%s\" cannot be run from a recipe."
+msgstr ""
+
+#. translators: %s: hook.
+#: includes/integrations/core.php:649
+#, php-format
+msgid "\"%s\" is a filter: it changes a value while a page loads, so there is nothing to run on its own."
+msgstr ""
+
+#. translators: %s: hook.
+#: includes/integrations/core.php:653
+#, php-format
+msgid "Nothing listens to \"%s\" (is the plugin active?)."
+msgstr ""
+
+#: includes/integrations/core.php:656
+#: includes/integrations/send.php:177
+msgid "Recipes triggered each other too many times; stopped to avoid a loop."
+msgstr ""
+
+#: includes/integrations/core.php:671
+msgid "Change a plugin setting"
+msgstr ""
+
+#: includes/integrations/core.php:684
+msgid "Key inside the option (optional, for array options; dots for nesting)"
+msgstr ""
+
+#: includes/integrations/core.php:688
+msgid "New value (JSON: \"text\", 1, true, {...})"
+msgstr ""
+
+#. translators: %s: option.
+#: includes/integrations/core.php:695
+#, php-format
+msgid "The setting \"%s\" cannot be changed from a recipe."
+msgstr ""
+
+#. translators: %s: option.
+#: includes/integrations/core.php:700
+#, php-format
+msgid "The setting \"%s\" does not exist."
+msgstr ""
+
+#: includes/integrations/core.php:705
+msgid "This setting is not a list of keys."
+msgstr ""
+
+#. translators: %s: key.
+#: includes/integrations/core.php:713
+#, php-format
+msgid "The key \"%s\" looks like a password or API key and cannot be changed from a recipe."
+msgstr ""
+
+#: includes/integrations/core.php:716
+msgid "The key path does not exist."
+msgstr ""
+
+#. translators: %s: option.
+#: includes/integrations/core.php:730
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: includes/integrations/core.php:740
+msgid "Activate or deactivate a plugin"
+msgstr ""
+
+#: includes/integrations/core.php:754
+msgid "State"
+msgstr ""
+
+#: includes/integrations/core.php:765
+msgid "The recipe owner is not allowed to switch plugins on or off on this site."
+msgstr ""
+
+#: includes/integrations/core.php:769
+msgid "Perforks Workflow Automations cannot switch itself off."
+msgstr ""
+
+#. translators: %s: plugin file.
+#: includes/integrations/core.php:773
+#, php-format
+msgid "Plugin \"%s\" is not installed."
+msgstr ""
+
+#: includes/integrations/core.php:777
+msgid "This plugin is activated for the whole network and cannot be switched from a site recipe."
+msgstr ""
+
+#. translators: %s: plugin file.
+#: includes/integrations/core.php:790
+#, php-format
+msgid "Activated %s"
+msgstr ""
+
+#. translators: %s: plugin file.
+#: includes/integrations/core.php:792
+#, php-format
+msgid "Deactivated %s"
+msgstr ""
+
+#: includes/integrations/core.php:801
+msgid "Clean up the database"
+msgstr ""
+
+#: includes/integrations/core.php:806
+msgid "Expired transients"
+msgstr ""
+
+#: includes/integrations/core.php:811
+msgid "Spam and trashed comments"
+msgstr ""
+
+#: includes/integrations/core.php:816
+msgid "Keep this many revisions per post (-1 = do not touch)"
+msgstr ""
+
+#: includes/integrations/core.php:825
+msgid "expired transients"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/integrations/core.php:833
+#, php-format
+msgid "%d comments"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/integrations/core.php:850
+#, php-format
+msgid "%d revisions"
+msgstr ""
+
+#. translators: %s: list.
+#: includes/integrations/core.php:854
+#, php-format
+msgid "Cleaned: %s"
+msgstr ""
+
+#: includes/integrations/events.php:102
+msgid "The Events Calendar: create an event"
+msgstr ""
+
+#: includes/integrations/events.php:118
+msgid "Start (YYYY-MM-DD HH:MM, site time zone)"
+msgstr ""
+
+#: includes/integrations/events.php:123
+msgid "End (empty = one hour after the start)"
+msgstr ""
+
+#: includes/integrations/events.php:127
+msgid "All-day event"
+msgstr ""
+
+#: includes/integrations/events.php:132
+msgid "Venue ID (Events → Venues; 0 = none or by name)"
+msgstr ""
+
+#: includes/integrations/events.php:137
+msgid "Venue name (used when the Venue ID is 0: an existing venue with this exact name, or a new one)"
+msgstr ""
+
+#: includes/integrations/events.php:155
+msgid "The recipe owner may not create events with this status."
+msgstr ""
+
+#: includes/integrations/events.php:159
+msgid "The event needs a title."
+msgstr ""
+
+#: includes/integrations/events.php:164
+msgid "The start or end date is not valid; use YYYY-MM-DD HH:MM."
+msgstr ""
+
+#: includes/integrations/events.php:167
+msgid "The event cannot end before it starts."
+msgstr ""
+
+#. translators: %d: venue id.
+#: includes/integrations/events.php:175
+#, php-format
+msgid "Venue %d does not exist."
+msgstr ""
+
+#: includes/integrations/events.php:196
+msgid "The recipe owner may not create venues."
+msgstr ""
+
+#: includes/integrations/events.php:207
+msgid "The venue could not be created."
+msgstr ""
+
+#: includes/integrations/events.php:226
+msgid "The Events Calendar did not create the event."
+msgstr ""
+
+#. translators: %s: event title.
+#: includes/integrations/events.php:230
+#, php-format
+msgid "Event \"%s\" created"
+msgstr ""
+
+#: includes/integrations/events.php:248
+msgid "Only for this appointment type ID (0 = any type)"
+msgstr ""
+
+#: includes/integrations/events.php:268
+msgid "Simply Schedule Appointments: appointment booked"
+msgstr ""
+
+#: includes/integrations/events.php:289
+msgid "Simply Schedule Appointments: appointment cancelled"
+msgstr ""
+
+#: includes/integrations/events.php:304
+msgid "Simply Schedule Appointments: appointment rescheduled"
+msgstr ""
+
+#. translators: %d: line number.
+#: includes/integrations/form-builder.php:48
+#, php-format
+msgid "Line %d of the fields has no label."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/integrations/form-builder.php:52
+#, php-format
+msgid "The field \"%s\" needs choices, e.g. \"select: A, B, C\"."
+msgstr ""
+
+#: includes/integrations/form-builder.php:70
+msgid "A form can have up to 50 fields."
+msgstr ""
+
+#: includes/integrations/form-builder.php:74
+msgid "Add at least one field, one per line."
+msgstr ""
+
+#: includes/integrations/form-builder.php:105
+msgid "Contact Form 7 is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:108
+msgid "The recipe owner may not create Contact Form 7 forms."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/integrations/form-builder.php:120
+#, php-format
+msgid "The field \"%s\" needs choices without square brackets or double quotes."
+msgstr ""
+
+#. translators: %s: form title.
+#: includes/integrations/form-builder.php:139
+#, php-format
+msgid "New entry: %s"
+msgstr ""
+
+#: includes/integrations/form-builder.php:151
+msgid "Contact Form 7 did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:170
+msgid "Mammoth Forms is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:174
+msgid "The recipe owner may not create Mammoth Forms forms."
+msgstr ""
+
+#: includes/integrations/form-builder.php:210
+msgid "Mammoth Forms did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:299
+msgid "WPForms is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:302
+msgid "The recipe owner may not create WPForms forms."
+msgstr ""
+
+#: includes/integrations/form-builder.php:308
+#: includes/integrations/form-builder.php:346
+msgid "WPForms did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:364
+msgid "Fluent Forms is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:367
+msgid "The recipe owner may not create Fluent Forms forms."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/integrations/form-builder.php:377
+#, php-format
+msgid "Fluent Forms has no field for \"%s\"."
+msgstr ""
+
+#: includes/integrations/form-builder.php:413
+#: includes/integrations/form-builder.php:417
+msgid "Fluent Forms did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:442
+msgid "Ninja Forms is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:446
+msgid "The recipe owner may not create Ninja Forms forms."
+msgstr ""
+
+#: includes/integrations/form-builder.php:462
+msgid "Ninja Forms did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:498
+msgid "Sending"
+msgstr ""
+
+#: includes/integrations/form-builder.php:514
+msgid "Record Submission"
+msgstr ""
+
+#: includes/integrations/form-builder.php:519
+msgid "Success Message"
+msgstr ""
+
+#: includes/integrations/form-builder.php:521
+#: includes/integrations/form-builder.php:677
+msgid "Thank you, your message was sent."
+msgstr ""
+
+#: includes/integrations/form-builder.php:545
+msgid "Formidable Forms is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:550
+msgid "The recipe owner may not create Formidable Forms forms."
+msgstr ""
+
+#: includes/integrations/form-builder.php:564
+msgid "Formidable Forms did not save the form."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/integrations/form-builder.php:584
+#, php-format
+msgid "Formidable Forms did not save the field \"%s\"."
+msgstr ""
+
+#: includes/integrations/form-builder.php:626
+msgid "Forminator is not active."
+msgstr ""
+
+#: includes/integrations/form-builder.php:630
+msgid "The recipe owner may not create Forminator forms."
+msgstr ""
+
+#: includes/integrations/form-builder.php:686
+msgid "Forminator did not save the form."
+msgstr ""
+
+#: includes/integrations/form-builder.php:701
+msgid "Create a form"
+msgstr ""
+
+#: includes/integrations/form-builder.php:711
+msgid "Form plugin"
+msgstr ""
+
+#: includes/integrations/form-builder.php:722
+msgid "The form is made with that plugin, which must be active. Field types it lacks become the nearest one: phone, website and date become plain text in WPForms Lite, a phone in Fluent Forms (free) is plain text, a website in Ninja Forms is plain text and a date in Formidable Forms (free) is plain text. Only Contact Form 7 and WPForms send each entry by email as they are made; in the others, add a notification in the form plugin or use the form-submitted trigger. The step lists the key each field got (label => key), for {{trigger.fields.<key>}} in a form-submitted recipe; Formidable Forms keeps keys unique on the whole site, so it may add a number, e.g. email2."
+msgstr ""
+
+#: includes/integrations/form-builder.php:726
+msgid "Form title"
+msgstr ""
+
+#: includes/integrations/form-builder.php:732
+msgid "Fields, one per line: Label | type | required"
+msgstr ""
+
+#: includes/integrations/form-builder.php:734
+msgid "Types: text, email, tel, url, number, date, textarea, select, radio, checkbox. Choices after a colon: \"select: A, B, C\". To show the form, use the \"new page\" option below, or write the plugin shortcode with the form ID the step gives, e.g. [contact-form-7 id=\"{{steps.N.id}}\"] or [wpforms id=\"{{steps.N.id}}\"]."
+msgstr ""
+
+#: includes/integrations/form-builder.php:739
+msgid "Also put it on a new page with this title (empty = no page)"
+msgstr ""
+
+#: includes/integrations/form-builder.php:743
+msgid "Slug of that page (empty = from the title)"
+msgstr ""
+
+#: includes/integrations/form-builder.php:748
+msgid "Status of that page"
+msgstr ""
+
+#: includes/integrations/form-builder.php:757
+msgid "Send entries to (Contact Form 7)"
+msgstr ""
+
+#: includes/integrations/form-builder.php:778
+msgid "The form needs a title."
+msgstr ""
+
+#. translators: %s: address.
+#: includes/integrations/form-builder.php:787
+#, php-format
+msgid "\"%s\" is not a valid email address."
+msgstr ""
+
+#. translators: 1: form id, 2: number of fields.
+#: includes/integrations/form-builder.php:796
+#, php-format
+msgid "Created form #%1$d with %2$d field"
+msgid_plural "Created form #%1$d with %2$d fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page address.
+#: includes/integrations/form-builder.php:834
+#, php-format
+msgid "and put it on the page %s"
+msgstr ""
+
+#: includes/integrations/forms.php:79
+msgid "WPForms: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:120
+msgid "Mammoth Forms: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:168
+msgid "Fluent Forms: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:179
+msgid "Form ID (Fluent Forms → Forms; empty = any form)"
+msgstr ""
+
+#: includes/integrations/forms.php:209
+msgid "Ninja Forms: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:219
+msgid "Form ID (Ninja Forms → Dashboard; empty = any form)"
+msgstr ""
+
+#: includes/integrations/forms.php:255
+msgid "Formidable Forms: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:266
+msgid "Form ID (Formidable → Forms; empty = any form)"
+msgstr ""
+
+#: includes/integrations/forms.php:308
+msgid "Forminator: form submitted"
+msgstr ""
+
+#: includes/integrations/forms.php:319
+msgid "Form ID (Forminator → Forms; empty = any form)"
+msgstr ""
+
+#. translators: %s: course id.
+#: includes/integrations/learning.php:64
+#, php-format
+msgid "Course %s does not exist."
+msgstr ""
+
+#: includes/integrations/learning.php:80
+msgid "Only for this course ID (0 = any course)"
+msgstr ""
+
+#: includes/integrations/learning.php:89
+msgid "Any result"
+msgstr ""
+
+#: includes/integrations/learning.php:90
+msgid "Passed"
+msgstr ""
+
+#: includes/integrations/learning.php:101
+msgid "User ID of the student (e.g. {{trigger.user_id}})"
+msgstr ""
+
+#: includes/integrations/learning.php:118
+msgid "Tutor LMS: student enrolled in a course"
+msgstr ""
+
+#: includes/integrations/learning.php:139
+msgid "Tutor LMS: student completed a course"
+msgstr ""
+
+#: includes/integrations/learning.php:160
+msgid "Tutor LMS: student completed a lesson"
+msgstr ""
+
+#: includes/integrations/learning.php:185
+msgid "Tutor LMS: student finished a quiz"
+msgstr ""
+
+#: includes/integrations/learning.php:224
+msgid "The recipe owner may not manage Tutor LMS enrolments."
+msgstr ""
+
+#: includes/integrations/learning.php:240
+msgid "Tutor LMS: enrol a user in a course"
+msgstr ""
+
+#: includes/integrations/learning.php:249
+#: includes/integrations/learning.php:317
+msgid "Course ID (Tutor LMS → Courses)"
+msgstr ""
+
+#: includes/integrations/learning.php:261
+msgid "This version of Tutor LMS cannot enrol students from a recipe."
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:270
+#, php-format
+msgid "Pending enrolment of %1$s in %2$s completed"
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:277
+#: includes/integrations/learning.php:497
+#, php-format
+msgid "%1$s was already enrolled in %2$s"
+msgstr ""
+
+#. translators: %s: course title.
+#: includes/integrations/learning.php:294
+#, php-format
+msgid "Tutor LMS did not enrol the user in %s (is the course published?)."
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:298
+#: includes/integrations/learning.php:506
+#, php-format
+msgid "%1$s enrolled in %2$s"
+msgstr ""
+
+#: includes/integrations/learning.php:308
+msgid "Tutor LMS: cancel a course enrolment"
+msgstr ""
+
+#: includes/integrations/learning.php:329
+msgid "This version of Tutor LMS cannot cancel enrolments from a recipe."
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:335
+#: includes/integrations/learning.php:533
+#, php-format
+msgid "%1$s was not enrolled in %2$s"
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:341
+#, php-format
+msgid "Enrolment of %1$s in %2$s cancelled"
+msgstr ""
+
+#: includes/integrations/learning.php:365
+msgid "LifterLMS: student enrolled in a course"
+msgstr ""
+
+#: includes/integrations/learning.php:386
+msgid "LifterLMS: student completed a course"
+msgstr ""
+
+#: includes/integrations/learning.php:407
+msgid "LifterLMS: student completed a lesson"
+msgstr ""
+
+#: includes/integrations/learning.php:429
+msgid "LifterLMS: student finished a quiz"
+msgstr ""
+
+#: includes/integrations/learning.php:470
+msgid "Course or membership ID (LifterLMS → Courses / Memberships)"
+msgstr ""
+
+#: includes/integrations/learning.php:479
+msgid "LifterLMS: enrol a user in a course or membership"
+msgstr ""
+
+#: includes/integrations/learning.php:492
+msgid "The recipe owner may not enrol students in LifterLMS."
+msgstr ""
+
+#. translators: %s: course title.
+#: includes/integrations/learning.php:502
+#, php-format
+msgid "LifterLMS did not enrol the user in %s."
+msgstr ""
+
+#: includes/integrations/learning.php:515
+msgid "LifterLMS: remove a user from a course or membership"
+msgstr ""
+
+#: includes/integrations/learning.php:528
+msgid "The recipe owner may not remove students in LifterLMS."
+msgstr ""
+
+#. translators: 1: user name, 2: course title.
+#: includes/integrations/learning.php:538
+#, php-format
+msgid "%1$s removed from %2$s"
+msgstr ""
+
+#: includes/integrations/marketing.php:166
+msgid "Email address"
+msgstr ""
+
+#: includes/integrations/marketing.php:172
+msgid "Also replace the name of someone already on the list"
+msgstr ""
+
+#: includes/integrations/marketing.php:174
+msgid "Off: a person who is already a subscriber keeps the name they have, whatever the trigger data says."
+msgstr ""
+
+#: includes/integrations/marketing.php:186
+msgid "MailPoet: add or update a subscriber in lists"
+msgstr ""
+
+#: includes/integrations/marketing.php:194
+#: includes/integrations/marketing.php:372
+#: includes/integrations/marketing.php:630
+#: includes/integrations/site.php:634
+msgid "First name"
+msgstr ""
+
+#: includes/integrations/marketing.php:198
+#: includes/integrations/marketing.php:376
+#: includes/integrations/marketing.php:634
+#: includes/integrations/site.php:638
+msgid "Last name"
+msgstr ""
+
+#: includes/integrations/marketing.php:204
+msgid "List IDs (MailPoet → Lists: the number in the list's link)"
+msgstr ""
+
+#: includes/integrations/marketing.php:209
+msgid "Tags (comma separated names, optional)"
+msgstr ""
+
+#: includes/integrations/marketing.php:215
+msgid "The recipe owner may not manage MailPoet subscribers."
+msgstr ""
+
+#: includes/integrations/marketing.php:219
+#: includes/integrations/marketing.php:407
+#: includes/integrations/marketing.php:659
+msgid "No valid email address."
+msgstr ""
+
+#: includes/integrations/marketing.php:223
+msgid "Choose at least one list."
+msgstr ""
+
+#. translators: 1: email address, 2: MailPoet status.
+#: includes/integrations/marketing.php:247
+#, php-format
+msgid "Left %1$s alone: their MailPoet status is \"%2$s\"."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:258
+#: includes/integrations/marketing.php:681
+#, php-format
+msgid "%s was already handled in the last 15 minutes; nothing was done."
+msgstr ""
+
+#. translators: %s: error message from MailPoet.
+#: includes/integrations/marketing.php:289
+#: includes/integrations/marketing.php:293
+#, php-format
+msgid "MailPoet: %s"
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:298
+#, php-format
+msgid "Added %s to MailPoet."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:300
+#, php-format
+msgid "Updated %s in MailPoet."
+msgstr ""
+
+#: includes/integrations/marketing.php:312
+msgid "MailPoet: someone subscribed to a list"
+msgstr ""
+
+#: includes/integrations/marketing.php:321
+#: includes/integrations/marketing.php:569
+msgid "Only these list IDs (empty = any list)"
+msgstr ""
+
+#: includes/integrations/marketing.php:322
+msgid "MailPoet fires this once the subscription is confirmed."
+msgstr ""
+
+#: includes/integrations/marketing.php:364
+msgid "FluentCRM: add or update a contact"
+msgstr ""
+
+#: includes/integrations/marketing.php:381
+#: includes/integrations/marketing.php:507
+msgid "List IDs (FluentCRM → Contacts → Lists)"
+msgstr ""
+
+#: includes/integrations/marketing.php:386
+#: includes/integrations/marketing.php:502
+msgid "Tag IDs (FluentCRM → Contacts → Tags)"
+msgstr ""
+
+#: includes/integrations/marketing.php:391
+msgid "Status of a new contact"
+msgstr ""
+
+#: includes/integrations/marketing.php:394
+msgid "Pending: FluentCRM sends its double opt-in email"
+msgstr ""
+
+#: includes/integrations/marketing.php:395
+msgid "Subscribed without confirmation (only for people who already agreed)"
+msgstr ""
+
+#: includes/integrations/marketing.php:397
+msgid "Only a new contact can be subscribed without confirmation. An existing contact who is not subscribed yet gets the double opt-in email; one who unsubscribed, bounced or complained is left alone."
+msgstr ""
+
+#: includes/integrations/marketing.php:403
+#: includes/integrations/marketing.php:512
+msgid "The recipe owner may not manage FluentCRM contacts."
+msgstr ""
+
+#: includes/integrations/marketing.php:412
+msgid "The FluentCRM contacts API is not available."
+msgstr ""
+
+#. translators: 1: email address, 2: FluentCRM status.
+#: includes/integrations/marketing.php:421
+#, php-format
+msgid "Left %1$s alone: their FluentCRM status is \"%2$s\"."
+msgstr ""
+
+#. translators: %s: error message from FluentCRM.
+#: includes/integrations/marketing.php:456
+#: includes/integrations/marketing.php:537
+#, php-format
+msgid "FluentCRM: %s"
+msgstr ""
+
+#: includes/integrations/marketing.php:459
+msgid "FluentCRM did not save the contact."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:468
+#, php-format
+msgid "Updated %s in FluentCRM."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:470
+#, php-format
+msgid "Added %s to FluentCRM."
+msgstr ""
+
+#: includes/integrations/marketing.php:483
+msgid "FluentCRM: add or remove tags and lists of a contact"
+msgstr ""
+
+#: includes/integrations/marketing.php:488
+msgid "Email address of an existing contact"
+msgstr ""
+
+#: includes/integrations/marketing.php:492
+msgid "Change"
+msgstr ""
+
+#: includes/integrations/marketing.php:495
+msgid "Add these tags and lists"
+msgstr ""
+
+#: includes/integrations/marketing.php:496
+msgid "Remove these tags and lists"
+msgstr ""
+
+#: includes/integrations/marketing.php:517
+msgid "Choose at least one tag or list."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:524
+#, php-format
+msgid "There is no FluentCRM contact with the address %s."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:542
+#, php-format
+msgid "Removed the tags and lists from %s."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:544
+#, php-format
+msgid "Added the tags and lists to %s."
+msgstr ""
+
+#: includes/integrations/marketing.php:554
+msgid "FluentCRM: a contact was created"
+msgstr ""
+
+#: includes/integrations/marketing.php:568
+msgid "FluentCRM: tags were added to a contact"
+msgstr ""
+
+#: includes/integrations/marketing.php:568
+msgid "Only these tag IDs (empty = any tag)"
+msgstr ""
+
+#: includes/integrations/marketing.php:569
+msgid "FluentCRM: a contact was added to lists"
+msgstr ""
+
+#: includes/integrations/marketing.php:622
+msgid "Newsletter: subscribe someone"
+msgstr ""
+
+#: includes/integrations/marketing.php:639
+msgid "List numbers (Newsletter → Lists; empty = only the lists Newsletter adds by itself)"
+msgstr ""
+
+#: includes/integrations/marketing.php:644
+msgid "Confirmation"
+msgstr ""
+
+#: includes/integrations/marketing.php:647
+msgid "As set in Newsletter (single or double opt-in)"
+msgstr ""
+
+#: includes/integrations/marketing.php:648
+msgid "Double opt-in: Newsletter emails a confirmation link"
+msgstr ""
+
+#: includes/integrations/marketing.php:649
+msgid "Single opt-in without confirmation (only for people who already agreed)"
+msgstr ""
+
+#: includes/integrations/marketing.php:655
+msgid "The recipe owner may not manage Newsletter subscribers."
+msgstr ""
+
+#: includes/integrations/marketing.php:663
+msgid "This Newsletter version does not offer its subscription API."
+msgstr ""
+
+#. translators: %s: list numbers.
+#: includes/integrations/marketing.php:675
+#, php-format
+msgid "Newsletter has no list %s."
+msgstr ""
+
+#. translators: %s: error message from Newsletter.
+#: includes/integrations/marketing.php:706
+#, php-format
+msgid "Newsletter: %s"
+msgstr ""
+
+#: includes/integrations/marketing.php:709
+msgid "Newsletter did not accept the subscription."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:715
+#, php-format
+msgid "Subscribed %s."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/integrations/marketing.php:717
+#, php-format
+msgid "Subscription of %s started: Newsletter asked them to confirm it."
+msgstr ""
+
+#: includes/integrations/marketing.php:728
+msgid "Newsletter: someone subscribed (maybe not confirmed yet)"
+msgstr ""
+
+#: includes/integrations/marketing.php:743
+msgid "Newsletter: a subscription was confirmed"
+msgstr ""
+
+#: includes/integrations/marketing.php:764
+msgid "Mailchimp for WP: someone subscribed through a form"
+msgstr ""
+
+#: includes/integrations/marketing.php:774
+msgid "Only this form ID (0 = any form; Mailchimp for WP → Form)"
+msgstr ""
+
+#: includes/integrations/marketing.php:813
+msgid "Mailchimp for WP: someone subscribed through a sign-up checkbox"
+msgstr ""
+
+#: includes/integrations/pages.php:213
+msgid "Duplicate a post or page"
+msgstr ""
+
+#: includes/integrations/pages.php:218
+msgid "Post or page ID to copy"
+msgstr ""
+
+#: includes/integrations/pages.php:223
+msgid "Title of the copy (empty = original title + \"(copy)\")"
+msgstr ""
+
+#: includes/integrations/pages.php:227
+msgid "Status of the copy"
+msgstr ""
+
+#: includes/integrations/pages.php:233
+msgid "Copy custom fields and page-builder data (Elementor, Beaver Builder, Bricks, ACF…)"
+msgstr ""
+
+#: includes/integrations/pages.php:238
+msgid "Copy categories, tags and other terms"
+msgstr ""
+
+#. translators: %s: post type.
+#: includes/integrations/pages.php:249
+#, php-format
+msgid "Items of the type \"%s\" cannot be duplicated."
+msgstr ""
+
+#: includes/integrations/pages.php:255
+msgid "Only published content can be copied to a copy that is not a draft."
+msgstr ""
+
+#. translators: 1: id of the original, 2: id of the copy, 3: title.
+#: includes/integrations/pages.php:307
+#, php-format
+msgid "Copied #%1$d to #%2$d \"%3$s\""
+msgstr ""
+
+#: includes/integrations/pages.php:320
+msgid "Find and replace text in a post or page"
+msgstr ""
+
+#: includes/integrations/pages.php:325
+msgid "Post or page ID"
+msgstr ""
+
+#: includes/integrations/pages.php:330
+msgid "Find"
+msgstr ""
+
+#: includes/integrations/pages.php:335
+msgid "Replace with"
+msgstr ""
+
+#: includes/integrations/pages.php:336
+msgid "Plain text. It is placed exactly where the text was found, so it also works inside page builders such as Elementor."
+msgstr ""
+
+#: includes/integrations/pages.php:341
+msgid "Where"
+msgstr ""
+
+#: includes/integrations/pages.php:344
+msgid "Everywhere: title, content, excerpt, page-builder data and custom fields"
+msgstr ""
+
+#: includes/integrations/pages.php:345
+msgid "Content only"
+msgstr ""
+
+#: includes/integrations/pages.php:346
+msgid "Title only"
+msgstr ""
+
+#: includes/integrations/pages.php:351
+msgid "Match upper and lower case exactly"
+msgstr ""
+
+#. translators: %s: post type.
+#: includes/integrations/pages.php:362
+#, php-format
+msgid "Text in items of the type \"%s\" cannot be replaced."
+msgstr ""
+
+#: includes/integrations/pages.php:366
+msgid "The text to find must be at least 2 characters long."
+msgstr ""
+
+#. translators: 1: text, 2: post id.
+#: includes/integrations/pages.php:417
+#, php-format
+msgid "\"%1$s\" was not found in #%2$d; nothing changed."
+msgstr ""
+
+#. translators: 1: number of replacements, 2: post id, 3: list of places.
+#: includes/integrations/pages.php:421
+#, php-format
+msgid "Replaced %1$d time in #%2$d (%3$s)"
+msgid_plural "Replaced %1$d times in #%2$d (%3$s)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/pages.php:432
+msgid "Change many posts or pages at once"
+msgstr ""
+
+#: includes/integrations/pages.php:446
+msgid "Which ones: status now"
+msgstr ""
+
+#: includes/integrations/pages.php:453
+msgid "Scheduled"
+msgstr ""
+
+#: includes/integrations/pages.php:460
+msgid "Only older than (days; 0 = any age)"
+msgstr ""
+
+#: includes/integrations/pages.php:466
+msgid "Only in these categories (names, comma separated; empty = all)"
+msgstr ""
+
+#: includes/integrations/pages.php:471
+msgid "Only when the title or content contains (empty = all)"
+msgstr ""
+
+#: includes/integrations/pages.php:476
+msgid "At most this many per run (1–200)"
+msgstr ""
+
+#: includes/integrations/pages.php:482
+msgid "Change them to"
+msgstr ""
+
+#: includes/integrations/pages.php:489
+msgid "Move to the trash"
+msgstr ""
+
+#: includes/integrations/pages.php:490
+msgid "Delete permanently (only items already in the trash)"
+msgstr ""
+
+#: includes/integrations/pages.php:503
+msgid "Only items that are already in the trash can be deleted permanently. Choose \"Trash\" under \"Which ones\"."
+msgstr ""
+
+#: includes/integrations/pages.php:529
+msgid "None of these categories exists; nothing changed."
+msgstr ""
+
+#. translators: 1: number changed, 2: number skipped.
+#: includes/integrations/pages.php:554
+#, php-format
+msgid "Changed %1$d, skipped %2$d (no permission or an error)."
+msgstr ""
+
+#: includes/integrations/pages.php:564
+msgid "Add an image from a web address to the media library"
+msgstr ""
+
+#: includes/integrations/pages.php:569
+msgid "Image address (https://…)"
+msgstr ""
+
+#: includes/integrations/pages.php:574
+msgid "Title (empty = file name)"
+msgstr ""
+
+#: includes/integrations/pages.php:578
+msgid "Alternative text"
+msgstr ""
+
+#: includes/integrations/pages.php:582
+msgid "Attach to post or page ID (0 = none)"
+msgstr ""
+
+#: includes/integrations/pages.php:586
+msgid "Make it the featured image of that post"
+msgstr ""
+
+#: includes/integrations/pages.php:591
+msgid "The recipe owner may not upload files."
+msgstr ""
+
+#: includes/integrations/pages.php:605
+msgid "The image address must be a public http(s) address."
+msgstr ""
+
+#. translators: %d: attachment id.
+#: includes/integrations/pages.php:618
+#, php-format
+msgid "Added image #%d to the media library"
+msgstr ""
+
+#. translators: %d: attachment id.
+#: includes/integrations/pages.php:618
+msgid "(set as featured image)"
+msgstr ""
+
+#: includes/integrations/send.php:55
+msgid "This route cannot be called from a recipe."
+msgstr ""
+
+#: includes/integrations/send.php:61
+msgid "Recipes cannot change users, site settings, plugins or themes through the REST API."
+msgstr ""
+
+#. translators: %s: parameter name.
+#: includes/integrations/send.php:69
+#, php-format
+msgid "The parameter \"%s\" cannot be sent from a recipe."
+msgstr ""
+
+#: includes/integrations/send.php:80
+msgid "Send a Telegram message"
+msgstr ""
+
+#: includes/integrations/send.php:86
+msgid "Bot token (from @BotFather)"
+msgstr ""
+
+#: includes/integrations/send.php:88
+msgid "Create a bot with @BotFather in Telegram and paste its token here. Messages go through the Telegram Bot API."
+msgstr ""
+
+#: includes/integrations/send.php:92
+msgid "Chat ID (a user, group or @channel)"
+msgstr ""
+
+#: includes/integrations/send.php:97
+msgid "Message (tokens allowed)"
+msgstr ""
+
+#: includes/integrations/send.php:104
+msgid "The bot token does not look right (it reads like 123456:ABC…)."
+msgstr ""
+
+#: includes/integrations/send.php:118
+msgid "Could not reach Telegram."
+msgstr ""
+
+#. translators: %s: Telegram error.
+#: includes/integrations/send.php:123
+#, php-format
+msgid "Telegram said: %s"
+msgstr ""
+
+#: includes/integrations/send.php:136
+msgid "Call a REST API route of WordPress or any plugin"
+msgstr ""
+
+#: includes/integrations/send.php:155
+msgid "Route (e.g. /wp/v2/posts)"
+msgstr ""
+
+#: includes/integrations/send.php:161
+msgid "Parameters (JSON object)"
+msgstr ""
+
+#: includes/integrations/send.php:167
+msgid "Enter a route such as /wp/v2/posts."
+msgstr ""
+
+#: includes/integrations/send.php:171
+msgid "Replace the {…} part of the route with a real value or a token."
+msgstr ""
+
+#: includes/integrations/send.php:174
+msgid "Perforks Workflow Automations cannot call its own routes."
+msgstr ""
+
+#. translators: 1: HTTP status, 2: message.
+#: includes/integrations/send.php:204
+#, php-format
+msgid "The route answered %1$d %2$s"
+msgstr ""
+
+#. translators: 1: method, 2: route, 3: status.
+#: includes/integrations/send.php:208
+#, php-format
+msgid "%1$s %2$s → %3$d"
+msgstr ""
+
+#: includes/integrations/seo.php:59
+msgid "The recipe owner may not change the advanced Yoast SEO settings (noindex, canonical URL)."
+msgstr ""
+
+#: includes/integrations/seo.php:94
+msgid "The recipe owner may not change the Rank Math title, description or focus keyword."
+msgstr ""
+
+#: includes/integrations/seo.php:97
+msgid "The recipe owner may not change the advanced Rank Math settings (robots, canonical URL)."
+msgstr ""
+
+#: includes/integrations/seo.php:183
+msgid "This version of All in One SEO cannot be changed from a recipe."
+msgstr ""
+
+#: includes/integrations/seo.php:186
+msgid "The recipe owner may not change the All in One SEO settings of posts."
+msgstr ""
+
+#. translators: %s: database error.
+#: includes/integrations/seo.php:217
+#, php-format
+msgid "All in One SEO could not save: %s"
+msgstr ""
+
+#: includes/integrations/seo.php:228
+msgid "Set the SEO title, description, focus keyword and indexing of a post"
+msgstr ""
+
+#: includes/integrations/seo.php:242
+msgid "SEO title (empty = keep)"
+msgstr ""
+
+#: includes/integrations/seo.php:243
+msgid "The variables of your SEO plugin, such as %%sitename%% in Yoast SEO, work in the text you type; in data from the trigger they are shown as plain text."
+msgstr ""
+
+#: includes/integrations/seo.php:248
+msgid "Meta description (empty = keep)"
+msgstr ""
+
+#: includes/integrations/seo.php:253
+msgid "Focus keyword (empty = keep)"
+msgstr ""
+
+#: includes/integrations/seo.php:258
+msgid "Search engines"
+msgstr ""
+
+#: includes/integrations/seo.php:261
+msgid "Keep as it is"
+msgstr ""
+
+#: includes/integrations/seo.php:262
+msgid "Hide from search results (noindex)"
+msgstr ""
+
+#: includes/integrations/seo.php:263
+msgid "Show in search results (index)"
+msgstr ""
+
+#: includes/integrations/seo.php:264
+msgid "Use the SEO plugin's default for this post type"
+msgstr ""
+
+#: includes/integrations/seo.php:269
+msgid "Canonical URL (empty = keep)"
+msgstr ""
+
+#: includes/integrations/seo.php:279
+msgid "No supported SEO plugin is active."
+msgstr ""
+
+#: includes/integrations/seo.php:295
+msgid "The canonical URL must be a full http or https address."
+msgstr ""
+
+#: includes/integrations/seo.php:300
+msgid "Nothing to change: every field is empty."
+msgstr ""
+
+#. translators: 1: post id, 2: names of the SEO plugins.
+#: includes/integrations/seo.php:313
+#, php-format
+msgid "Set the SEO data of #%1$d in %2$s"
+msgstr ""
+
+#: includes/integrations/site.php:22
+msgid "object cache"
+msgstr ""
+
+#: includes/integrations/site.php:109
+msgid "A file is added to the media library"
+msgstr ""
+
+#: includes/integrations/site.php:136
+msgid "A comment is marked as spam"
+msgstr ""
+
+#: includes/integrations/site.php:150
+msgid "The theme is changed"
+msgstr ""
+
+#: includes/integrations/site.php:168
+msgid "A plugin is deactivated"
+msgstr ""
+
+#: includes/integrations/site.php:181
+msgid "WordPress, a plugin, a theme or a translation was updated"
+msgstr ""
+
+#: includes/integrations/site.php:192
+msgid "Anything"
+msgstr ""
+
+#: includes/integrations/site.php:193
+#: includes/integrations/updates.php:862
+msgid "Plugins"
+msgstr ""
+
+#: includes/integrations/site.php:194
+#: includes/integrations/updates.php:863
+msgid "Themes"
+msgstr ""
+
+#: includes/integrations/site.php:195
+#: includes/integrations/updates.php:864
+msgid "WordPress itself"
+msgstr ""
+
+#: includes/integrations/site.php:196
+msgid "Translations"
+msgstr ""
+
+#: includes/integrations/site.php:230
+msgid "A user profile is updated"
+msgstr ""
+
+#: includes/integrations/site.php:243
+msgid "A user is deleted"
+msgstr ""
+
+#: includes/integrations/site.php:258
+msgid "Change WordPress settings (title, tagline, reading, permalinks…)"
+msgstr ""
+
+#: includes/integrations/site.php:265
+msgid "Site title (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:270
+msgid "Tagline (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:275
+msgid "Time zone, e.g. Europe/Athens (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:280
+msgid "Date format, e.g. d/m/Y (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:285
+msgid "Time format, e.g. H:i (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:290
+msgid "Blog pages show at most (0 = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:295
+msgid "Your homepage displays"
+msgstr ""
+
+#: includes/integrations/site.php:299
+msgid "Your latest posts"
+msgstr ""
+
+#: includes/integrations/site.php:300
+msgid "A static page"
+msgstr ""
+
+#: includes/integrations/site.php:306
+msgid "Homepage: page ID (0 = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:312
+msgid "Posts page: page ID (0 = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:318
+msgid "Search engine visibility"
+msgstr ""
+
+#: includes/integrations/site.php:322
+msgid "Allow search engines"
+msgstr ""
+
+#: includes/integrations/site.php:323
+msgid "Discourage search engines"
+msgstr ""
+
+#: includes/integrations/site.php:329
+msgid "Comments on new posts"
+msgstr ""
+
+#: includes/integrations/site.php:333
+msgid "Allowed"
+msgstr ""
+
+#: includes/integrations/site.php:334
+msgid "Closed"
+msgstr ""
+
+#: includes/integrations/site.php:340
+msgid "Permalink structure, e.g. /%postname%/ (empty = keep)"
+msgstr ""
+
+#: includes/integrations/site.php:345
+#: includes/integrations/site.php:419
+#: includes/integrations/site.php:435
+msgid "The recipe owner may not change the site settings."
+msgstr ""
+
+#. translators: %s: time zone as typed.
+#: includes/integrations/site.php:357
+#, php-format
+msgid "\"%s\" is not a time zone; use a name such as Europe/Athens."
+msgstr ""
+
+#. translators: %d: page id.
+#: includes/integrations/site.php:373
+#, php-format
+msgid "Page %d does not exist or is not published."
+msgstr ""
+
+#: includes/integrations/site.php:393
+msgid "The permalink structure must contain at least one tag such as %postname%."
+msgstr ""
+
+#. translators: %s: list of settings.
+#: includes/integrations/site.php:405
+#, php-format
+msgid "Changed: %s"
+msgstr ""
+
+#: includes/integrations/site.php:414
+msgid "Refresh permalinks (fixes \"page not found\" after changes)"
+msgstr ""
+
+#: includes/integrations/site.php:422
+msgid "Permalinks refreshed."
+msgstr ""
+
+#: includes/integrations/site.php:430
+msgid "Clear the site caches (WordPress and caching plugins)"
+msgstr ""
+
+#. translators: %s: list of caches.
+#: includes/integrations/site.php:439
+#, php-format
+msgid "Cleared: %s"
+msgstr ""
+
+#: includes/integrations/site.php:448
+msgid "Approve, hold, spam, trash or reply to a comment"
+msgstr ""
+
+#: includes/integrations/site.php:453
+msgid "Comment ID (e.g. {{trigger.comment.id}})"
+msgstr ""
+
+#: includes/integrations/site.php:459
+msgid "Change it to"
+msgstr ""
+
+#: includes/integrations/site.php:464
+msgid "Pending"
+msgstr ""
+
+#: includes/integrations/site.php:465
+msgid "Spam"
+msgstr ""
+
+#: includes/integrations/site.php:471
+msgid "Reply (empty = no reply)"
+msgstr ""
+
+#. translators: %s: comment id.
+#: includes/integrations/site.php:478
+#, php-format
+msgid "Comment %s does not exist."
+msgstr ""
+
+#: includes/integrations/site.php:481
+msgid "The recipe owner may not moderate this comment."
+msgstr ""
+
+#: includes/integrations/site.php:511
+msgid "replied"
+msgstr ""
+
+#. translators: 1: comment id, 2: what was done.
+#: includes/integrations/site.php:515
+#, php-format
+msgid "Comment #%1$d: %2$s"
+msgstr ""
+
+#: includes/integrations/site.php:525
+msgid "Add a page, post or link to a menu"
+msgstr ""
+
+#: includes/integrations/site.php:531
+msgid "Menu"
+msgstr ""
+
+#: includes/integrations/site.php:537
+msgid "Page or post ID (e.g. {{steps.1.id}}; 0 = a link instead)"
+msgstr ""
+
+#: includes/integrations/site.php:541
+msgid "Link address (when there is no page or post)"
+msgstr ""
+
+#: includes/integrations/site.php:545
+msgid "Menu label (empty = page title)"
+msgstr ""
+
+#: includes/integrations/site.php:550
+msgid "Put it under menu item ID (0 = top level)"
+msgstr ""
+
+#: includes/integrations/site.php:555
+msgid "The recipe owner may not change menus."
+msgstr ""
+
+#. translators: %s: menu id.
+#: includes/integrations/site.php:560
+#, php-format
+msgid "Menu %s does not exist."
+msgstr ""
+
+#. translators: %d: post id.
+#: includes/integrations/site.php:576
+#, php-format
+msgid "Post %d is not published, so it is not added to a menu."
+msgstr ""
+
+#: includes/integrations/site.php:592
+msgid "Give a page or post ID, or a link address."
+msgstr ""
+
+#. translators: 1: menu name.
+#: includes/integrations/site.php:600
+#, php-format
+msgid "Added to the menu \"%s\""
+msgstr ""
+
+#: includes/integrations/site.php:610
+msgid "Create a user (not an administrator or editor)"
+msgstr ""
+
+#: includes/integrations/site.php:616
+msgid "Email"
+msgstr ""
+
+#: includes/integrations/site.php:622
+msgid "Username (empty = from the email)"
+msgstr ""
+
+#: includes/integrations/site.php:627
+msgid "Role"
+msgstr ""
+
+#: includes/integrations/site.php:642
+msgid "Email the new user a link to set a password"
+msgstr ""
+
+#: includes/integrations/site.php:648
+msgid "The recipe owner may not create users."
+msgstr ""
+
+#. translators: %s: role.
+#: includes/integrations/site.php:655
+#, php-format
+msgid "A recipe cannot create users with the role \"%s\"."
+msgstr ""
+
+#: includes/integrations/site.php:659
+msgid "The email address is not valid."
+msgstr ""
+
+#. translators: 1: username, 2: role.
+#: includes/integrations/site.php:683
+#, php-format
+msgid "Created user %1$s (%2$s)"
+msgstr ""
+
+#: includes/integrations/site.php:693
+msgid "Start a personal data export or erasure request"
+msgstr ""
+
+#: includes/integrations/site.php:698
+msgid "Email of the person"
+msgstr ""
+
+#: includes/integrations/site.php:705
+msgid "Request"
+msgstr ""
+
+#: includes/integrations/site.php:708
+msgid "Export personal data"
+msgstr ""
+
+#: includes/integrations/site.php:709
+msgid "Erase personal data"
+msgstr ""
+
+#: includes/integrations/site.php:716
+msgid "The recipe owner may not handle personal data requests."
+msgstr ""
+
+#. translators: %d: request id.
+#: includes/integrations/site.php:725
+#, php-format
+msgid "Request #%d created; a confirmation email was sent."
+msgstr ""
+
+#. translators: %s: capability.
+#: includes/integrations/updates.php:33
+#, php-format
+msgid "The recipe owner is not allowed to do this on this site (%s)."
+msgstr ""
+
+#: includes/integrations/updates.php:36
+msgid "WordPress cannot update files directly on this server (it would ask for FTP details), so automatic updates cannot run."
+msgstr ""
+
+#: includes/integrations/updates.php:72
+msgid "PHP error on the page"
+msgstr ""
+
+#. translators: 1: page URL, 2: HTTP status, 3: extra note.
+#: includes/integrations/updates.php:129
+#, php-format
+msgid "%1$s answered HTTP %2$d %3$s"
+msgstr ""
+
+#. translators: %s: pages, each with the HTTP status or the error it answered.
+#: includes/integrations/updates.php:180
+#, php-format
+msgid "The site could not be checked after updating because it did not answer normally before (%s). No health check protected this run."
+msgstr ""
+
+#. translators: %s: pages, each with the HTTP status or the error it answered.
+#: includes/integrations/updates.php:183
+#, php-format
+msgid "Part of the site could not be checked after updating because it did not answer normally before (%s). Only the other pages were checked."
+msgstr ""
+
+#. translators: %s: folder path.
+#: includes/integrations/updates.php:305
+#, php-format
+msgid "The copy of the previous version is kept for one day in %s."
+msgstr ""
+
+#: includes/integrations/updates.php:318
+msgid "its files are missing"
+msgstr ""
+
+#: includes/integrations/updates.php:392
+msgid "Another update (WordPress automatic updates or another recipe) is running on this site, so nothing was updated this time."
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: version.
+#: includes/integrations/updates.php:448
+#, php-format
+msgid "%1$s: version %2$s broke this site before and was rolled back, so it is skipped until a newer version is released."
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: version, 3: date and time.
+#: includes/integrations/updates.php:453
+#, php-format
+msgid "%1$s: version %2$s was rolled back while the site had errors that the rollback did not fix, so it is skipped until %3$s and then tried again. You can still update it by hand."
+msgstr ""
+
+#. translators: %s: plugin file or theme folder.
+#: includes/integrations/updates.php:461
+#, php-format
+msgid "%s: WordPress cannot download this update automatically (a licence may be needed), so it is skipped."
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: version.
+#: includes/integrations/updates.php:466
+#, php-format
+msgid "%1$s: version %2$s needs a newer PHP or WordPress than this site has, so it is skipped."
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: reason.
+#: includes/integrations/updates.php:475
+#, php-format
+msgid "%1$s not updated: no rollback copy could be made (%2$s)"
+msgstr ""
+
+#: includes/integrations/updates.php:505
+msgid "the update did not install"
+msgstr ""
+
+#. translators: %s: reason.
+#: includes/integrations/updates.php:522
+#: includes/integrations/updates.php:553
+#, php-format
+msgid "The plugin is now inactive: %s"
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: reason, 3: version still installed.
+#: includes/integrations/updates.php:526
+#, php-format
+msgid "%1$s: update failed (%2$s), still on %3$s"
+msgstr ""
+
+#. translators: %s: reason.
+#: includes/integrations/updates.php:538
+#, php-format
+msgid "the plugin could not be activated again: %s"
+msgstr ""
+
+#. translators: 1: plugin/theme, 2: versions, 3: reason.
+#: includes/integrations/updates.php:585
+#, php-format
+msgid "%1$s %2$s may have broken the site: %3$s"
+msgstr ""
+
+#: includes/integrations/updates.php:603
+msgid "Only the files were restored: changes that the update made to the database are not undone."
+msgstr ""
+
+#. translators: 1: count, 2: list.
+#: includes/integrations/updates.php:606
+#, php-format
+msgid "Updated %1$d: %2$s"
+msgstr ""
+
+#. translators: 1: item, 2: broken version, 3: restored version, 4: reason.
+#: includes/integrations/updates.php:611
+#, php-format
+msgid "ROLLED BACK %1$s: version %2$s broke the site (%4$s); %3$s is back and the site works again."
+msgstr ""
+
+#. translators: 1: item, 2: broken version, 3: reason, 4: restore error or note.
+#: includes/integrations/updates.php:613
+#, php-format
+msgid "ROLLED BACK %1$s from %2$s (%3$s), but the site still has errors — check it now. %4$s"
+msgstr ""
+
+#: includes/integrations/updates.php:625
+msgid "Nothing to update."
+msgstr ""
+
+#. translators: %s: version.
+#: includes/integrations/updates.php:769
+#, php-format
+msgid "WordPress %s is up to date (for the chosen kind of releases)."
+msgstr ""
+
+#: includes/integrations/updates.php:778
+msgid "WordPress could not access its own files to update itself (the WordPress folder is not writable by the server), so nothing was updated."
+msgstr ""
+
+#. translators: 1: old version, 2: new version.
+#: includes/integrations/updates.php:782
+#, php-format
+msgid "WordPress %1$s → %2$s"
+msgstr ""
+
+#. translators: 1: what was done, 2: problem.
+#: includes/integrations/updates.php:790
+#, php-format
+msgid "%1$s, but the site now has errors: %2$s — check it now."
+msgstr ""
+
+#: includes/integrations/updates.php:811
+msgid "All translations are up to date."
+msgstr ""
+
+#. translators: 1: number updated, 2: number offered, 3: last reason (may be empty).
+#: includes/integrations/updates.php:835
+#, php-format
+msgid "Updated %1$d of %2$d translation packs. %3$s"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/integrations/updates.php:839
+#, php-format
+msgid "Updated %d translation packs."
+msgstr ""
+
+#: includes/integrations/updates.php:846
+msgid "Updates"
+msgstr ""
+
+#: includes/integrations/updates.php:851
+msgid "A new update is available"
+msgstr ""
+
+#: includes/integrations/updates.php:858
+msgid "For"
+msgstr ""
+
+#: includes/integrations/updates.php:861
+msgid "Plugins, themes or WordPress"
+msgstr ""
+
+#: includes/integrations/updates.php:886
+msgid "Update WordPress itself"
+msgstr ""
+
+#: includes/integrations/updates.php:892
+msgid "Also major versions (off = only security and maintenance releases)"
+msgstr ""
+
+#: includes/integrations/updates.php:896
+msgid "Check the site after the update"
+msgstr ""
+
+#: includes/integrations/updates.php:907
+msgid "The recipe owner may not update WordPress."
+msgstr ""
+
+#: includes/integrations/updates.php:922
+msgid "Which"
+msgstr ""
+
+#: includes/integrations/updates.php:925
+msgid "All with an update"
+msgstr ""
+
+#: includes/integrations/updates.php:926
+msgid "Only these"
+msgstr ""
+
+#: includes/integrations/updates.php:927
+msgid "All except these"
+msgstr ""
+
+#: includes/integrations/updates.php:933
+msgid "Plugins or themes"
+msgstr ""
+
+#: includes/integrations/updates.php:939
+msgid "Check the site after each update"
+msgstr ""
+
+#: includes/integrations/updates.php:944
+msgid "Roll back an update that breaks the site"
+msgstr ""
+
+#: includes/integrations/updates.php:964
+msgid "Update plugins"
+msgstr ""
+
+#: includes/integrations/updates.php:981
+msgid "All plugins are up to date."
+msgstr ""
+
+#: includes/integrations/updates.php:995
+msgid "Update themes"
+msgstr ""
+
+#: includes/integrations/updates.php:1011
+msgid "All themes are up to date."
+msgstr ""
+
+#: includes/integrations/updates.php:1023
+msgid "Update translations"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:15
+msgid "Backups"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:23
+msgid "UpdraftPlus: take a backup"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:33
+msgid "Files and database"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:35
+msgid "Files only"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:40
+msgid "Keep it on the server only (do not send to remote storage)"
+msgstr ""
+
+#: includes/integrations/updraftplus.php:50
+msgid "The recipe owner is not allowed to manage UpdraftPlus backups."
+msgstr ""
+
+#: includes/integrations/updraftplus.php:55
+msgid "This UpdraftPlus version does not offer the backup hook."
+msgstr ""
+
+#: includes/integrations/updraftplus.php:72
+msgid "Backup of the files and database queued. UpdraftPlus runs it in the background within a few minutes."
+msgstr ""
+
+#: includes/integrations/updraftplus.php:73
+msgid "Backup of the database queued. UpdraftPlus runs it in the background within a few minutes."
+msgstr ""
+
+#: includes/integrations/updraftplus.php:74
+msgid "Backup of the files queued. UpdraftPlus runs it in the background within a few minutes."
+msgstr ""
+
+#: includes/integrations/updraftplus.php:86
+msgid "UpdraftPlus: a backup finished"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:56
+msgid "WooCommerce: new order"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:75
+msgid "WooCommerce: order status changes"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:84
+msgid "Only when the new status is (none ticked = any)"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:128
+msgid "WooCommerce: product is low in stock"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:141
+msgid "WooCommerce: product is out of stock"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:166
+msgid "WooCommerce: create a coupon"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:173
+msgid "Code (empty = random)"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:182
+msgid "Fixed amount on the cart"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:183
+msgid "Fixed amount per product"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:203
+msgid "Only for this email (e.g. {{trigger.order.email}})"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:208
+msgid "Free shipping"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:213
+msgid "The recipe owner may not create coupons."
+msgstr ""
+
+#. translators: %s: coupon code.
+#: includes/integrations/woocommerce.php:218
+#, php-format
+msgid "A coupon with the code %s already exists."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:222
+msgid "The coupon amount must be a number above zero (and at most 100 for a percentage)."
+msgstr ""
+
+#: includes/integrations/woocommerce.php:241
+msgid "The coupon could not be saved."
+msgstr ""
+
+#. translators: %s: coupon code.
+#: includes/integrations/woocommerce.php:245
+#, php-format
+msgid "Coupon %s created"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:256
+msgid "WooCommerce: add a note to an order"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:273
+msgid "Send it to the customer too"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:291
+msgid "WooCommerce: change an order status"
+msgstr ""
+
+#: includes/integrations/woocommerce.php:310
+msgid "Note for the order history (optional)"
+msgstr ""
+
+#. translators: %s: status.
+#: includes/integrations/woocommerce.php:321
+#, php-format
+msgid "Unknown order status \"%s\"."
+msgstr ""
+
+#. translators: 1: order number, 2: old status, 3: new status.
+#: includes/integrations/woocommerce.php:326
+#, php-format
+msgid "Order %1$s: %2$s → %3$s"
+msgstr ""
+
+#: includes/integrations/wordfence.php:16
+msgid "Wordfence: start a scan"
+msgstr ""
+
+#: includes/integrations/wordfence.php:17
+msgid "Security"
+msgstr ""
+
+#: includes/integrations/wordfence.php:31
+msgid "This Wordfence version does not offer a way to start scans."
+msgstr ""
+
+#: includes/integrations/wordfence.php:35
+msgid "Wordfence has no licence key yet, so it cannot scan. Finish the Wordfence setup (a free licence is enough) and the scans will run."
+msgstr ""
+
+#. translators: %s: reason given by Wordfence.
+#: includes/integrations/wordfence.php:47
+#, php-format
+msgid "Wordfence could not start the scan: %s"
+msgstr ""
+
+#: includes/integrations/wordfence.php:49
+msgid "Scan started. Wordfence emails its own results as configured in Wordfence."
+msgstr ""
+
+#: assets/builder.js:51
+msgid "is"
+msgstr ""
+
+#: assets/builder.js:52
+msgid "is not"
+msgstr ""
+
+#: assets/builder.js:53
+msgid "contains"
+msgstr ""
+
+#: assets/builder.js:54
+msgid "does not contain"
+msgstr ""
+
+#: assets/builder.js:55
+msgid "is greater than"
+msgstr ""
+
+#: assets/builder.js:56
+msgid "is less than"
+msgstr ""
+
+#: assets/builder.js:57
+msgid "is empty"
+msgstr ""
+
+#: assets/builder.js:58
+msgid "is not empty"
+msgstr ""
+
+#. translators: 1: trigger or action name, 2: plugin name.
+#: assets/builder.js:158
+#, js-format
+msgid "%1$s — needs %2$s"
+msgstr ""
+
+#. translators: 1: part of the recipe (When, Step 2…), 2: field name.
+#: assets/builder.js:298
+#, js-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. translators: 1: part of the recipe (Step 2…), 2: field name.
+#: assets/builder.js:311
+#, js-format
+msgid "%1$s: %2$s — replace the {…} part with a real value or a token."
+msgstr ""
+
+#: assets/builder.js:323
+msgid "Add at least one step."
+msgstr ""
+
+#. translators: %d: step number.
+#: assets/builder.js:326
+#: assets/builder.js:1255
+#, js-format
+msgid "Step %d"
+msgstr ""
+
+#: assets/builder.js:347
+msgid "Insert data"
+msgstr ""
+
+#: assets/builder.js:353
+msgid "Insert data from the trigger or earlier steps"
+msgstr ""
+
+#: assets/builder.js:377
+msgid "Nothing to choose from on this site."
+msgstr ""
+
+#: assets/builder.js:408
+msgid "— Choose —"
+msgstr ""
+
+#. translators: %s: the saved value.
+#: assets/builder.js:410
+#, js-format
+msgid "%s (not found on this site)"
+msgstr ""
+
+#: assets/builder.js:462
+msgid "Not valid JSON — it will be saved as plain text."
+msgstr ""
+
+#: assets/builder.js:488
+msgid "This ability needs no input."
+msgstr ""
+
+#: assets/builder.js:491
+msgid "This ability takes a complex input; write it as JSON."
+msgstr ""
+
+#: assets/builder.js:517
+msgid "— Not set —"
+msgstr ""
+
+#: assets/builder.js:560
+#: assets/builder.js:569
+msgid "The test could not run."
+msgstr ""
+
+#: assets/builder.js:576
+msgid "Test: show what would happen"
+msgstr ""
+
+#: assets/builder.js:577
+msgid "Nothing is run or sent; you see the data, the conditions and every step with its values filled in."
+msgstr ""
+
+#: assets/builder.js:580
+#: assets/builder.js:822
+msgid "Close"
+msgstr ""
+
+#: assets/builder.js:584
+msgid "The recipe changed since this test — run it again."
+msgstr ""
+
+#: assets/builder.js:587
+msgid "Trigger data"
+msgstr ""
+
+#: assets/builder.js:591
+msgid "Conditions (any must match)"
+msgstr ""
+
+#: assets/builder.js:591
+msgid "Conditions (all must match)"
+msgstr ""
+
+#: assets/builder.js:597
+msgid "With this data the recipe would run these steps:"
+msgstr ""
+
+#: assets/builder.js:597
+msgid "With this data the conditions do not match, so nothing would run. The steps would be:"
+msgstr ""
+
+#: assets/builder.js:602
+msgid "changes the site"
+msgstr ""
+
+#: assets/builder.js:607
+msgid "(empty)"
+msgstr ""
+
+#: assets/builder.js:610
+#: assets/builder.js:1174
+msgid "(no steps yet)"
+msgstr ""
+
+#: assets/builder.js:736
+msgid "Could not search the hooks. Reload the page and try again."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: assets/builder.js:750
+#, js-format
+msgid "Recorded on this site, fired by %s."
+msgstr ""
+
+#: assets/builder.js:752
+msgid "Not found in the code that was read (it may still exist if a plugin builds the name at run time)."
+msgstr ""
+
+#: assets/builder.js:775
+msgid "Search, e.g. order paid, form, backup…"
+msgstr ""
+
+#. translators: <a> and </a> wrap the link to the Discover screen; keep both tags.
+#: assets/builder.js:778
+msgid "Search every hook in the code of WordPress, your plugins and theme, or type a hook name. Full list in <a>Discover</a>."
+msgstr ""
+
+#: assets/builder.js:817
+msgid "No hook matches. Try other words."
+msgstr ""
+
+#. translators: 1: shown, 2: total.
+#: assets/builder.js:818
+#, js-format
+msgid "Showing %1$d of %2$d — add words to narrow it down."
+msgstr ""
+
+#: assets/builder.js:832
+msgid "Data it passes (use these in the steps):"
+msgstr ""
+
+#. translators: 1: number of values the hook passes, 2: name of the field "Number of arguments to capture".
+#: assets/builder.js:838
+#, js-format
+msgid "This hook passes %1$d value; raise \"%2$s\" to use the rest."
+msgid_plural "This hook passes %1$d values; raise \"%2$s\" to use the rest."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/builder.js:843
+msgid "This is a filter: it runs while a page is being prepared, often many times. The recipe runs at most once per page load, and the value is never changed."
+msgstr ""
+
+#: assets/builder.js:844
+msgid "This is a filter, not an action: it only changes a value while a page loads, so running it as a step does nothing. Pick an action."
+msgstr ""
+
+#: assets/builder.js:845
+msgid "The {…} part of this name changes at run time; replace it with a real value."
+msgstr ""
+
+#: assets/builder.js:868
+msgid "Separate with commas."
+msgstr ""
+
+#: assets/builder.js:896
+msgid "Pick a route or type one; replace parts in {braces}, such as {id}, with a real value or a token."
+msgstr ""
+
+#: assets/builder.js:903
+msgid "Scheduled tasks registered by WordPress and every installed plugin."
+msgstr ""
+
+#: assets/builder.js:907
+msgid "Any form"
+msgstr ""
+
+#: assets/builder.js:933
+msgid "Any"
+msgstr ""
+
+#. translators: %s: time zone name.
+#: assets/builder.js:959
+#, js-format
+msgid "Time zone: %s"
+msgstr ""
+
+#: assets/builder.js:1092
+msgid "You changed the JSON but did not apply it. Click \"Apply JSON\", or \"Close JSON\" to discard the change, then save again."
+msgstr ""
+
+#: assets/builder.js:1173
+msgid "if conditions match"
+msgstr ""
+
+#: assets/builder.js:1179
+msgid "Please complete:"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: assets/builder.js:1196
+#, js-format
+msgid "This trigger needs %s, which is not active."
+msgstr ""
+
+#: assets/builder.js:1200
+msgid "Data this trigger provides:"
+msgstr ""
+
+#: assets/builder.js:1206
+msgid "Only if (optional)"
+msgstr ""
+
+#: assets/builder.js:1208
+msgid "Run when"
+msgstr ""
+
+#: assets/builder.js:1210
+msgid "all conditions match"
+msgstr ""
+
+#: assets/builder.js:1210
+msgid "any condition matches"
+msgstr ""
+
+#: assets/builder.js:1225
+msgid "Value"
+msgstr ""
+
+#: assets/builder.js:1228
+msgid "Check"
+msgstr ""
+
+#: assets/builder.js:1231
+msgid "Compared to"
+msgstr ""
+
+#: assets/builder.js:1234
+msgid "Remove condition"
+msgstr ""
+
+#: assets/builder.js:1244
+msgid "+ Add condition"
+msgstr ""
+
+#: assets/builder.js:1248
+msgid "Do"
+msgstr ""
+
+#: assets/builder.js:1266
+msgid "Move up"
+msgstr ""
+
+#: assets/builder.js:1269
+msgid "Move down"
+msgstr ""
+
+#: assets/builder.js:1272
+msgid "Remove step"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: assets/builder.js:1283
+#, js-format
+msgid "This step needs %s, which is not active. The run will fail at this step."
+msgstr ""
+
+#: assets/builder.js:1284
+msgid "Changes the site on its own — you will be asked to confirm when activating."
+msgstr ""
+
+#: assets/builder.js:1289
+msgid "If this step fails, continue with the next one"
+msgstr ""
+
+#: assets/builder.js:1299
+msgid "Add a step"
+msgstr ""
+
+#: assets/builder.js:1308
+msgid "+ Choose an action…"
+msgstr ""
+
+#: assets/builder.js:1312
+msgid "Email notifications"
+msgstr ""
+
+#: assets/builder.js:1318
+msgid "As in Settings (default: when it fails)"
+msgstr ""
+
+#: assets/builder.js:1319
+msgid "Only when it fails"
+msgstr ""
+
+#: assets/builder.js:1321
+msgid "Never for this recipe"
+msgstr ""
+
+#: assets/builder.js:1329
+msgid "Extra recipients for this recipe"
+msgstr ""
+
+#: assets/builder.js:1330
+msgid "In addition to the addresses in Settings. Separate with commas."
+msgstr ""
+
+#: assets/builder.js:1352
+msgid "Close JSON"
+msgstr ""
+
+#: assets/builder.js:1352
+msgid "Edit as JSON (advanced)"
+msgstr ""
+
+#: assets/builder.js:1354
+msgid "Recipe JSON"
+msgstr ""
+
+#: assets/builder.js:1379
+msgid "Apply JSON"
+msgstr ""
